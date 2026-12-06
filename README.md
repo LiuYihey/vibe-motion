@@ -4,7 +4,7 @@
 
 # Vibe Motion Collection
 
-一个总入口、树状分支的 AI Agent 代码动效集合。仓库根目录只有 **`SKILL.md` 一个可注册技能**；47 个 `GUIDE.md` 是按需阅读的分支说明，不是独立 Skill。
+一个总入口、树状分支的 AI Agent 代码动效集合。仓库根目录只有 **`SKILL.md` 一个可注册技能**；旧版 47 个注册入口已转为按需阅读的 `GUIDE.md`（另有 1 份原有的阶段参考文档，共 48 份 Guide），都不是独立 Skill。
 
 本仓库由 [LiuYihey](https://github.com/LiuYihey) 维护，整合 [vibe-motion](https://github.com/vibe-motion) 公开内容、外部渲染工程与本地配套工作流。来源、commit、许可证和第三方素材条款均保留在各自目录与 `catalog/repos.json` 中。
 

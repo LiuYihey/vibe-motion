@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T11:37:57.310552+00:00",
+  "generatedAt": "2026-12-06T11:42:18.352708+00:00",
   "registeredCount": 1,
   "guideCount": 48,
   "rule": "Only SKILL.md at the collection root is a registered skill. GUIDE.md files are on-demand branch documentation and must never be installed as separate skill directories.",

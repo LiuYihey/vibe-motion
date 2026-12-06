@@ -4,7 +4,7 @@
 
 # Vibe Motion Collection
 
-One registered skill with a tree of on-demand branches. The repository root contains the **only `SKILL.md`**; the 47 `GUIDE.md` files are branch documentation, not separate skill registrations.
+One registered skill with a tree of on-demand branches. The repository root contains the **only `SKILL.md`**. The 47 old registered entries are now on-demand `GUIDE.md` files, alongside one pre-existing phase guide (48 guides total), not separate skill registrations.
 
 Maintained by [LiuYihey](https://github.com/LiuYihey), with public Vibe Motion projects, external renderer dependencies, and selected local production workflows. Upstream revisions and licenses remain traceable through `catalog/repos.json` and each package's own notices.
 

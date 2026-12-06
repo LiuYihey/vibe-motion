@@ -345,7 +345,7 @@
       "commit": "f558ec411484b7b20893dff0a1d4408dd386044c",
       "path": ".",
       "origin": "vibe-motion",
-      "notes": "The original 17 skills remain at the repository root; generated catalog and integration layers are additive."
+      "notes": "The original 17 effect skills now live under branches/official as GUIDE.md branches. Historical compatibilityEdit strings refer to their pre-migration paths. Generated catalog and integration layers are additive."
     },
     {
       "id": "sound-official",

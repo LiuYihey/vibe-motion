@@ -237,23 +237,23 @@ def command_doctor(args: argparse.Namespace) -> int:
         print(f"  {path.relative_to(ROOT)}")
     roots = [Path(args.skills_root).expanduser().resolve()] if args.skills_root else [ROOT.parent]
     legacy = known_legacy_names()
+    status = 1 if extra else 0
     for root in roots:
         if not root.is_dir():
             continue
         candidates = []
-        for directory in root.iterdir():
-            if not directory.is_dir() or directory.name == "vibe-motion":
-                continue
-            skill_file = directory / "SKILL.md"
-            if not skill_file.is_file():
+        for skill_file in root.rglob("SKILL.md"):
+            if "vibe-motion" in skill_file.relative_to(root).parts:
                 continue
             name, _ = parse_frontmatter(skill_file.read_text(encoding="utf-8", errors="replace"))
-            if name in legacy or directory.name in legacy:
-                candidates.append(directory)
-        print(f"LEGACY_SIBLINGS_IN {root}: {len(candidates)}")
-        for directory in candidates:
-            print(f"  {directory.name}")
-    return 1 if extra else 0
+            if name in legacy or skill_file.parent.name in legacy:
+                candidates.append(skill_file)
+        print(f"LEGACY_REGISTERED_SKILL_MD_IN {root}: {len(candidates)}")
+        for skill_file in candidates:
+            print(f"  {skill_file}")
+        if candidates:
+            status = 1
+    return status
 
 
 def command_cleanup_installed(args: argparse.Namespace) -> int:
