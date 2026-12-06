@@ -45,7 +45,7 @@ python3 scripts/colorize.py a.jpg b.heic c.mov --size 1080x1920 -o out/reel.mp4 
 python3 scripts/colorize.py photo.jpg --set angle=0.09 --set bloom=0.7             # 加强旋焦和光晕
 ```
 
-参数说明见 [SKILL.md](SKILL.md)。
+参数说明见 [SKILL.md](GUIDE.md)。
 
 ## 说明
 

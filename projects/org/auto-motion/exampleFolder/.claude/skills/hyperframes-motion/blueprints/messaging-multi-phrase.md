@@ -119,7 +119,7 @@ Only listing parameters **unique to this blueprint**; standard parameters (`HOLD
 
 ## Spring → Ease Selection
 
-This blueprint has **no springs**. The clock tween is `ease: "none"`, the blink is a step function via modulo, the cuts are instant. The full spring → ease mapping in [SKILL.md](../SKILL.md) is not relevant here. If you want a soft fade-in instead of hard-cut between phrases, add a 0.1s opacity tween at each `startTime` — but that departs from the source's "statement, then statement" semantic.
+This blueprint has **no springs**. The clock tween is `ease: "none"`, the blink is a step function via modulo, the cuts are instant. The full spring → ease mapping in [SKILL.md](../GUIDE.md) is not relevant here. If you want a soft fade-in instead of hard-cut between phrases, add a 0.1s opacity tween at each `startTime` — but that departs from the source's "statement, then statement" semantic.
 
 ## Golden Sample
 

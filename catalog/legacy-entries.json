@@ -1,0 +1,334 @@
+{
+  "note": "Directories and nested SKILL.md files from the pre-single-entry layout. Updating a git checkout removes tracked nested entries. Use vm.py cleanup-installed for separately copied sibling directories.",
+  "entries": [
+    {
+      "name": "3d-chladni-render",
+      "legacyPath": "3d-chladni-render",
+      "guidePath": "branches/official/3d-chladni-render/GUIDE.md",
+      "sha256": "4c8a58a851ba1e4db1aa5fc0e51e38580921cac71450add74dc59b275cc15aad",
+      "wasRegistered": true
+    },
+    {
+      "name": "brand-launch-video-star",
+      "legacyPath": "brand-launch-video-star",
+      "guidePath": "branches/official/brand-launch-video-star/GUIDE.md",
+      "sha256": "0f300329fbc80ad4d3762e07d612aa5d4f32bd5780579484f883fdbeaca97650",
+      "wasRegistered": true
+    },
+    {
+      "name": "claude-typer",
+      "legacyPath": "claude-typer",
+      "guidePath": "branches/official/claude-typer/GUIDE.md",
+      "sha256": "d4a3abd39d9973c055b592431528c7b6b816c9092576b05b896f2dcbc29689b7",
+      "wasRegistered": true
+    },
+    {
+      "name": "colorize",
+      "legacyPath": "colorize",
+      "guidePath": "branches/official/colorize/GUIDE.md",
+      "sha256": "207684bffd8b2b64396cf13b68a0fbc98c9056a1ba0aa86b2312e04ebcf94f5f",
+      "wasRegistered": true
+    },
+    {
+      "name": "disney-animation-rule-skill",
+      "legacyPath": "disney-animation-rule-skill",
+      "guidePath": "branches/official/disney-animation-rule-skill/GUIDE.md",
+      "sha256": "a33d59ed81a97f39a6e7202bbc2f80b57cb23d3ff95dcf411f68ab0605fa0654",
+      "wasRegistered": true
+    },
+    {
+      "name": "explainer-default",
+      "legacyPath": "extensions/local/explainer-default",
+      "guidePath": "branches/local/explainer-default/GUIDE.md",
+      "sha256": "3dc4247d1e916cc070c432afbff4fb211e224ad463b4ca10c90c617abf68162e",
+      "wasRegistered": true
+    },
+    {
+      "name": "explainer-engaging",
+      "legacyPath": "extensions/local/explainer-engaging",
+      "guidePath": "branches/local/explainer-engaging/GUIDE.md",
+      "sha256": "969a4114a2396cd62bc381da6c8ffe61b68e471d3e4f16206d74d7574340d656",
+      "wasRegistered": true
+    },
+    {
+      "name": "explainer-high-energy",
+      "legacyPath": "extensions/local/explainer-high-energy",
+      "guidePath": "branches/local/explainer-high-energy/GUIDE.md",
+      "sha256": "4aafa6ddae8bc81e4e621d2852d2d0675d421bbba318eb81334f4dac1556fdec",
+      "wasRegistered": true
+    },
+    {
+      "name": "gsap",
+      "legacyPath": "extensions/local/gsap",
+      "guidePath": "branches/local/gsap/GUIDE.md",
+      "sha256": "d65cfadd0040f3b72377b43e5ccc088925a1397f19fcd258abcf4ed72100aa16",
+      "wasRegistered": true
+    },
+    {
+      "name": "hyperframes",
+      "legacyPath": "extensions/local/hyperframes",
+      "guidePath": "branches/local/hyperframes/GUIDE.md",
+      "sha256": "13bb7e2a3871d0352df8d975e75bb902d265c8514df2b8f82e1124e5027d9e7c",
+      "wasRegistered": true
+    },
+    {
+      "name": "hyperframes-cli",
+      "legacyPath": "extensions/local/hyperframes-cli",
+      "guidePath": "branches/local/hyperframes-cli/GUIDE.md",
+      "sha256": "a7b870543b0b86f71cd2a0c57de80ba5bd3d40616f92a3f9d6b230180780f4d9",
+      "wasRegistered": true
+    },
+    {
+      "name": "hyperframes-media",
+      "legacyPath": "extensions/local/hyperframes-media",
+      "guidePath": "branches/local/hyperframes-media/GUIDE.md",
+      "sha256": "8716eaeef8e36a21ba727a3d955c22c58f403b236a94e8900cd785fcd67343df",
+      "wasRegistered": true
+    },
+    {
+      "name": "mobius-promo-taste",
+      "legacyPath": "extensions/local/mobius-promo-taste",
+      "guidePath": "branches/local/mobius-promo-taste/GUIDE.md",
+      "sha256": "0f6a9eb4e4005865884faac14535a61ca580fb702a98adc95fae55fa638b09b8",
+      "wasRegistered": true
+    },
+    {
+      "name": "motion-broll",
+      "legacyPath": "extensions/local/motion-broll",
+      "guidePath": "branches/local/motion-broll/GUIDE.md",
+      "sha256": "78e7d064aba37b8b10ea39973c61200e3c16e325fa20074f97ab29e1df1866d2",
+      "wasRegistered": true
+    },
+    {
+      "name": "object-separation",
+      "legacyPath": "extensions/local/object-separation",
+      "guidePath": "branches/local/object-separation/GUIDE.md",
+      "sha256": "cf176a155dd3cd406dd948deafb316e09d6395ceaae018ba188b7bb47d08e002",
+      "wasRegistered": true
+    },
+    {
+      "name": "remotion-best-practices",
+      "legacyPath": "extensions/local/remotion-best-practices",
+      "guidePath": "branches/local/remotion-best-practices/GUIDE.md",
+      "sha256": "cd60a431e69bf8f4541d13ea3d14c72b68e124adda0c57ca2b43db41354f97a8",
+      "wasRegistered": true
+    },
+    {
+      "name": "sound-effects",
+      "legacyPath": "extensions/local/sound-effects",
+      "guidePath": "branches/local/sound-effects/GUIDE.md",
+      "sha256": "acce096a668b20b4592919a39349ec82931075f529eafb40b8b82062c57d3692",
+      "wasRegistered": true
+    },
+    {
+      "name": "video-production",
+      "legacyPath": "extensions/local/video-production",
+      "guidePath": "branches/local/video-production/GUIDE.md",
+      "sha256": "143532c632aca4d594a9a6e7f0724f562558ea17c89c70f800b1e93e49a81701",
+      "wasRegistered": true
+    },
+    {
+      "name": "sound",
+      "legacyPath": "extensions/official/sound",
+      "guidePath": "branches/official/sound/GUIDE.md",
+      "sha256": "b6079f025d6905f2c7821c833f6395905c4c82934901d81cddfd70a98a5be840",
+      "wasRegistered": true
+    },
+    {
+      "name": "fisheye-motion",
+      "legacyPath": "fisheye-motion",
+      "guidePath": "branches/official/fisheye-motion/GUIDE.md",
+      "sha256": "ffa8a39392be9db3b6bb7a8f4d227e1fc9ce629e15dc2d5e0c8fab42a56243a9",
+      "wasRegistered": true
+    },
+    {
+      "name": "light-spotlight-render",
+      "legacyPath": "light-spotlight-render",
+      "guidePath": "branches/official/light-spotlight-render/GUIDE.md",
+      "sha256": "e54a45202e4931123e2c208cfaf126ffa06f398faced5456c80806662c1920bf",
+      "wasRegistered": true
+    },
+    {
+      "name": "perspective-illusion",
+      "legacyPath": "perspective-illusion",
+      "guidePath": "branches/official/perspective-illusion/GUIDE.md",
+      "sha256": "95cd3aac253c1bd9fd0e6f78746c1ff3170b9821a9201d1ad0b71e730987029b",
+      "wasRegistered": true
+    },
+    {
+      "name": "pixel2motion",
+      "legacyPath": "pixel2motion",
+      "guidePath": "branches/official/pixel2motion/GUIDE.md",
+      "sha256": "1c0580d8496185e922e5b7e52146ed92aa5e59bcffd0b526f5b5ada6ecf643fb",
+      "wasRegistered": true
+    },
+    {
+      "name": "printed-curtain-render",
+      "legacyPath": "printed-curtain-render",
+      "guidePath": "branches/official/printed-curtain-render/GUIDE.md",
+      "sha256": "c6ea6bf487ce0d8228e98c05034f444e01efad78e90d854cf8afcfc59fe0f66e",
+      "wasRegistered": true
+    },
+    {
+      "name": "procedural-fish-render",
+      "legacyPath": "procedural-fish-render",
+      "guidePath": "branches/official/procedural-fish-render/GUIDE.md",
+      "sha256": "764865d3f8b22649f3f5d9c43f064dbc80e231ff537d180f625a52941e0b6e3c",
+      "wasRegistered": true
+    },
+    {
+      "name": "general-video",
+      "legacyPath": "projects/org/auto-motion/exampleFolder/.claude/skills/general-video",
+      "guidePath": "projects/org/auto-motion/exampleFolder/.claude/skills/general-video/GUIDE.md",
+      "sha256": "fda88f092b0ddd667512ffb7fce07366677d67fa65fbb64f78fc29e72656a81b",
+      "wasRegistered": true
+    },
+    {
+      "name": "hyperframes-cli",
+      "legacyPath": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes/cli",
+      "guidePath": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes/cli/GUIDE.md",
+      "sha256": "99d150dcc9a03dc1d4a4e11346e04e9bb10d8d6d013e0f7d57211164212e2c4e",
+      "wasRegistered": true
+    },
+    {
+      "name": "hyperframes-core",
+      "legacyPath": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes/core",
+      "guidePath": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes/core/GUIDE.md",
+      "sha256": "cbb05c4fa00ba716ca0947e04861ddf0052bd4fca10830e54758101456b700a1",
+      "wasRegistered": true
+    },
+    {
+      "name": "hyperframes-registry",
+      "legacyPath": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes/registry",
+      "guidePath": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes/registry/GUIDE.md",
+      "sha256": "7cc59175f290ed7512950107fc27c14b210619cda54f4d418d2838894fb795d6",
+      "wasRegistered": true
+    },
+    {
+      "name": "hyperframes",
+      "legacyPath": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes",
+      "guidePath": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes/GUIDE.md",
+      "sha256": "b1d2f1c65633a531dd416b0c715ba64bf522266ee0c750bca38193f442e6cb9c",
+      "wasRegistered": true
+    },
+    {
+      "name": "hyperframes-design",
+      "legacyPath": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes-design",
+      "guidePath": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes-design/GUIDE.md",
+      "sha256": "f34ed3acba6a191fb18665dd4729a20d673474fac8e7772e3e6b41f81ef9ef26",
+      "wasRegistered": true
+    },
+    {
+      "name": "hyperframes-motion",
+      "legacyPath": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes-motion",
+      "guidePath": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes-motion/GUIDE.md",
+      "sha256": "895e8e97cd5d510e918ee0c79bc824caf6284ae07f04dfcfcd780f12134bb68e",
+      "wasRegistered": true
+    },
+    {
+      "name": "image-gen",
+      "legacyPath": "projects/org/auto-motion/exampleFolder/.claude/skills/image-gen",
+      "guidePath": "projects/org/auto-motion/exampleFolder/.claude/skills/image-gen/GUIDE.md",
+      "sha256": "918f0fa956d5a3d72784e2d4d9342f2b18a112b9f6df3036471115f755b96e4d",
+      "wasRegistered": true
+    },
+    {
+      "name": "motion-graphics",
+      "legacyPath": "projects/org/auto-motion/exampleFolder/.claude/skills/motion-graphics",
+      "guidePath": "projects/org/auto-motion/exampleFolder/.claude/skills/motion-graphics/GUIDE.md",
+      "sha256": "47cb146f8d4e99bca015635af9a3df40ec84441a1f9849dee54893f53799ea73",
+      "wasRegistered": true
+    },
+    {
+      "name": "colorize",
+      "legacyPath": "projects/org/colorize",
+      "guidePath": "projects/org/colorize/GUIDE.md",
+      "sha256": "b08e46095fa9f092b6745325e903e33c574a5ff17ac644442d6279183b3f708d",
+      "wasRegistered": true
+    },
+    {
+      "name": "remotion-code-motion-explainer",
+      "legacyPath": "projects/org/remotion-code-motion-explainer",
+      "guidePath": "projects/org/remotion-code-motion-explainer/GUIDE.md",
+      "sha256": "7ffa799bf318baa13f58b3066cb81684c0a27d5003d6795a31d4f731d700af9c",
+      "wasRegistered": true
+    },
+    {
+      "name": "remotion-code-motion-explainer",
+      "legacyPath": "projects/org/remotion-code-motion-explainer-semantic",
+      "guidePath": "projects/org/remotion-code-motion-explainer-semantic/GUIDE.md",
+      "sha256": "515f93055074d3c40a6e9208169d7544d234b39433d3bb37fb1e826706cd822e",
+      "wasRegistered": true
+    },
+    {
+      "name": "cyxj-remotion-evolve",
+      "legacyPath": "projects/org/remotion-starter/.claude/skills/cyxj-remotion-evolve",
+      "guidePath": "projects/org/remotion-starter/.claude/skills/cyxj-remotion-evolve/GUIDE.md",
+      "sha256": "eb7f88340025625a97abb892d59e6e5d3f64c163e77a867d8bf9cdb3af7fffc1",
+      "wasRegistered": true
+    },
+    {
+      "name": "cyxj-remotion-overlay",
+      "legacyPath": "projects/org/remotion-starter/.claude/skills/cyxj-remotion-overlay",
+      "guidePath": "projects/org/remotion-starter/.claude/skills/cyxj-remotion-overlay/GUIDE.md",
+      "sha256": "52d17b1a2f101635ae3d83410582ffe957b746668502e3a7b5ec080070b1af81",
+      "wasRegistered": true
+    },
+    {
+      "name": "cyxj-remotion-produce",
+      "legacyPath": "projects/org/remotion-starter/.claude/skills/cyxj-remotion-produce",
+      "guidePath": "projects/org/remotion-starter/.claude/skills/cyxj-remotion-produce/GUIDE.md",
+      "sha256": "64a2ed2430c1e709678e1498e0c4238c346dd7be358549eb37ff8c8811d30133",
+      "wasRegistered": true
+    },
+    {
+      "name": "remotion-3d-ticker",
+      "legacyPath": "remotion-3d-ticker",
+      "guidePath": "branches/official/remotion-3d-ticker/GUIDE.md",
+      "sha256": "7db04e633a88bb15d3cad5ec42f3fe9ac50304962832be670f275997a07c7168",
+      "wasRegistered": true
+    },
+    {
+      "name": "remotion-candlestick",
+      "legacyPath": "remotion-candlestick",
+      "guidePath": "branches/official/remotion-candlestick/GUIDE.md",
+      "sha256": "b86f661833200e10973b9c2694dd3862af4b8ae4d44f7872040f1f7dab0d8639",
+      "wasRegistered": true
+    },
+    {
+      "name": "remotion-vinyl-player",
+      "legacyPath": "remotion-vinyl-player",
+      "guidePath": "branches/official/remotion-vinyl-player/GUIDE.md",
+      "sha256": "ada2f8a95e1ac3b354140331b122d74d0b1a41fd8d17603938c01706bf285457",
+      "wasRegistered": true
+    },
+    {
+      "name": "ruler-progress-render",
+      "legacyPath": "ruler-progress-render",
+      "guidePath": "branches/official/ruler-progress-render/GUIDE.md",
+      "sha256": "7ad872d3c71177cf3b6f5cf474eaf712bdadbcf2e6457a813277d550d5251461",
+      "wasRegistered": true
+    },
+    {
+      "name": "sound",
+      "legacyPath": "sound",
+      "guidePath": "branches/sound/GUIDE.md",
+      "sha256": "6911caf0362e0fa4a222b629ec2595109ff5836b5038bb31e92e0cec90fa1055",
+      "wasRegistered": true
+    },
+    {
+      "name": "threejs-earth-render",
+      "legacyPath": "threejs-earth-render",
+      "guidePath": "branches/official/threejs-earth-render/GUIDE.md",
+      "sha256": "4adcb0819b90fe4727aeb22744160811ee47508ca098b8348b7b748904e1cdbb",
+      "wasRegistered": true
+    },
+    {
+      "name": "wechat-2d-render",
+      "legacyPath": "wechat-2d-render",
+      "guidePath": "branches/official/wechat-2d-render/GUIDE.md",
+      "sha256": "7f398d8ecec8cf303d4388a9812c9a9522327e8d6d3925226a24ef278b3f006d",
+      "wasRegistered": true
+    }
+  ]
+}

@@ -22,7 +22,7 @@
       "repo": null,
       "ref": null,
       "commit": null,
-      "path": "extensions/local/explainer-default",
+      "path": "branches/local/explainer-default",
       "origin": "local-extension",
       "files": 2,
       "bytes": 23895
@@ -32,7 +32,7 @@
       "repo": null,
       "ref": null,
       "commit": null,
-      "path": "extensions/local/explainer-engaging",
+      "path": "branches/local/explainer-engaging",
       "origin": "local-extension",
       "files": 2,
       "bytes": 25896
@@ -42,7 +42,7 @@
       "repo": null,
       "ref": null,
       "commit": null,
-      "path": "extensions/local/explainer-high-energy",
+      "path": "branches/local/explainer-high-energy",
       "origin": "local-extension",
       "files": 2,
       "bytes": 22924
@@ -52,7 +52,7 @@
       "repo": null,
       "ref": null,
       "commit": null,
-      "path": "extensions/local/gsap",
+      "path": "branches/local/gsap",
       "origin": "local-agent-extension",
       "files": 3,
       "bytes": 23000
@@ -62,7 +62,7 @@
       "repo": null,
       "ref": null,
       "commit": null,
-      "path": "extensions/local/hyperframes",
+      "path": "branches/local/hyperframes",
       "origin": "local-agent-extension",
       "files": 54,
       "bytes": 343482
@@ -72,7 +72,7 @@
       "repo": null,
       "ref": null,
       "commit": null,
-      "path": "extensions/local/hyperframes-cli",
+      "path": "branches/local/hyperframes-cli",
       "origin": "local-agent-extension",
       "files": 1,
       "bytes": 8949
@@ -82,7 +82,7 @@
       "repo": null,
       "ref": null,
       "commit": null,
-      "path": "extensions/local/hyperframes-media",
+      "path": "branches/local/hyperframes-media",
       "origin": "local-agent-extension",
       "files": 1,
       "bytes": 14704
@@ -92,7 +92,7 @@
       "repo": null,
       "ref": null,
       "commit": null,
-      "path": "extensions/local/mobius-promo-taste",
+      "path": "branches/local/mobius-promo-taste",
       "origin": "local-extension",
       "files": 1,
       "bytes": 7554
@@ -102,7 +102,7 @@
       "repo": null,
       "ref": null,
       "commit": null,
-      "path": "extensions/local/motion-broll",
+      "path": "branches/local/motion-broll",
       "origin": "local-extension",
       "files": 25,
       "bytes": 213837
@@ -112,7 +112,7 @@
       "repo": null,
       "ref": null,
       "commit": null,
-      "path": "extensions/local/object-separation",
+      "path": "branches/local/object-separation",
       "origin": "local-extension",
       "files": 2,
       "bytes": 11554
@@ -122,7 +122,7 @@
       "repo": null,
       "ref": null,
       "commit": null,
-      "path": "extensions/local/remotion-best-practices",
+      "path": "branches/local/remotion-best-practices",
       "origin": "local-agent-plugin",
       "files": 40,
       "bytes": 111430
@@ -132,7 +132,7 @@
       "repo": null,
       "ref": null,
       "commit": null,
-      "path": "extensions/local/sound-effects",
+      "path": "branches/local/sound-effects",
       "origin": "local-extension",
       "files": 117,
       "bytes": 2514079
@@ -142,7 +142,7 @@
       "repo": null,
       "ref": null,
       "commit": null,
-      "path": "extensions/local/video-production",
+      "path": "branches/local/video-production",
       "origin": "local-extension",
       "files": 2,
       "bytes": 24699
@@ -152,7 +152,7 @@
       "repo": "LiuYihey/sound-skill",
       "ref": "main",
       "commit": "14301fe85f71349b5ec887098504dd25a5a596fc",
-      "path": "sound",
+      "path": "branches/sound",
       "origin": "personal-fork-with-local-skill-override",
       "localSkillSha256": "6911caf0362e0fa4a222b629ec2595109ff5836b5038bb31e92e0cec90fa1055",
       "files": 7,
@@ -352,7 +352,7 @@
       "repo": "vibe-motion/sound",
       "ref": "main",
       "commit": "5cedc7e0fd0f2021221198184c778c50d5228fdd",
-      "path": "extensions/official/sound",
+      "path": "branches/official/sound",
       "origin": "vibe-motion",
       "files": 7,
       "bytes": 853288
@@ -407,5 +407,12 @@
       "files": 13,
       "bytes": 77796
     }
-  ]
+  ],
+  "singleEntry": {
+    "router": "SKILL.md",
+    "registeredSkillCount": 1,
+    "guideFilename": "GUIDE.md",
+    "guideCount": 48,
+    "rule": "Nested GUIDE.md files are not agent registrations. vm.py copy restores original SKILL.md only inside writable project copies where the project runtime requires them."
+  }
 }

@@ -150,7 +150,7 @@ npx skills add vibe-motion/remotion-code-motion-explainer
 每个操作必须产生可见结果，保留可编辑参数，并输出联系表与 QC 证据。
 ```
 
-Skill 的完整 Agent 工作流见 [`SKILL.md`](./SKILL.md)，镜头目录见
+Skill 的完整 Agent 工作流见 [`SKILL.md`](./GUIDE.md)，镜头目录见
 [`assets/shot-library/shot-library.json`](./assets/shot-library/shot-library.json)。
 
 ## 项目结构

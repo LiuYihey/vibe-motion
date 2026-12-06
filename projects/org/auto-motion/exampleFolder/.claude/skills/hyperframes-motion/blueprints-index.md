@@ -1,6 +1,6 @@
 # Scene Blueprints (load on demand)
 
-> Read this file **only when** authoring a full scene from a pre-designed multi-phase choreography template. For atomic motion techniques, the rules index in [SKILL.md](./SKILL.md) is the default starting point.
+> Read this file **only when** authoring a full scene from a pre-designed multi-phase choreography template. For atomic motion techniques, the rules index in [SKILL.md](./GUIDE.md) is the default starting point.
 
 A **blueprint** describes a complete multi-phase scene with phase pipeline, glue code, and a working sample composition. Each blueprint has a runnable HTML example under `examples/` you can use as ground truth.
 
@@ -10,7 +10,7 @@ Match your scene's narrative role to a blueprint role: `social-proof`, `concept-
 
 If two blueprints fit, pick the one whose `uses` rules are closer to your visual plan — composing existing rules is cheaper than reinventing.
 
-If no blueprint fits, **compose rules directly** from [SKILL.md](./SKILL.md) — blueprints are starting points, not requirements.
+If no blueprint fits, **compose rules directly** from [SKILL.md](./GUIDE.md) — blueprints are starting points, not requirements.
 
 ## Blueprints
 

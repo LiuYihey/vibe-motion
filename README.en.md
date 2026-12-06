@@ -4,74 +4,70 @@
 
 # Vibe Motion Collection
 
-A complete code-driven motion collection for AI agents: one `vibe-motion` router, independently usable specialist skills, full Remotion and Three.js projects, automated video workflows, sound libraries, and production QA tools.
+One registered skill with a tree of on-demand branches. The repository root contains the **only `SKILL.md`**; the 47 `GUIDE.md` files are branch documentation, not separate skill registrations.
 
-Maintained by [LiuYihey](https://github.com/LiuYihey), built from the public [vibe-motion](https://github.com/vibe-motion) ecosystem and selected local workflows. Upstream origins, revisions, licenses, and third-party notices remain with their respective packages.
+Maintained by [LiuYihey](https://github.com/LiuYihey), with public Vibe Motion projects, external renderer dependencies, and selected local production workflows. Upstream revisions and licenses remain traceable through `catalog/repos.json` and each package's own notices.
 
-## Install globally for shared-agent directories
+## Install
 
 ```powershell
 git clone https://github.com/LiuYihey/vibe-motion.git "$HOME\.agents\skills\vibe-motion"
 ```
 
-To update an existing checkout:
+Restart the agent or start a new session after installation so its skill inventory is rebuilt.
 
-```powershell
-git -C "$HOME\.agents\skills\vibe-motion" pull --ff-only
-```
+## Upgrade from the old multi-entry layout
 
-Agents that read `~/.agents/skills` can discover the `vibe-motion` entry point directly. The original 17 specialist skill directories also remain at the repository root if you prefer to expose them as separate skills.
+The previous version had 17 standalone skills at the repository root and many nested `SKILL.md` files. Updating the repository does **not** remove separately copied sibling directories from an agent's skills root, which is why another server could report one router plus 47 independent entries.
 
-The interactive installer can select individual skills:
+Run this for every agent skills directory on each existing installation:
 
 ```bash
-npx skills add LiuYihey/vibe-motion
+# Preview legacy directories before moving them
+python ~/.agents/skills/vibe-motion/scripts/vm.py cleanup-installed --skills-root ~/.agents/skills
+
+# Move recognized directories to a timestamped backup outside the skills root
+python ~/.agents/skills/vibe-motion/scripts/vm.py cleanup-installed --skills-root ~/.agents/skills --apply --include-modified
 ```
 
-This full collection is substantially larger than a standalone instruction-only skill because it includes project source, textures, models, previews, and sound assets.
+Repeat with `--skills-root ~/.claude/skills`, `~/.codex/skills`, or the actual agent-specific path as needed. Use `doctor` to inspect the result:
+
+```bash
+python ~/.agents/skills/vibe-motion/scripts/vm.py doctor --skills-root ~/.agents/skills
+```
+
+Update a Git checkout with:
+
+```bash
+git -C ~/.agents/skills/vibe-motion pull --ff-only
+```
+
+If the server copies files instead of using Git, replace the entire old `vibe-motion` directory before copying the new version; otherwise old `*/SKILL.md` files can remain. Never copy individual `branches/` or `projects/` subdirectories into the skills root.
 
 ## Use
 
-Ask an agent to use `$vibe-motion`, describe the outcome, and provide source assets or an existing project. The agent reads the root [SKILL.md](SKILL.md), selects the relevant specialist, and works in a writable project directory rather than modifying the shared installation.
-
-Search the catalog from the collection root:
+Ask the agent to use `$vibe-motion` and describe the result. It reads the root router, then only the selected branch's `GUIDE.md`.
 
 ```bash
 python scripts/vm.py find "logo svg"
 python scripts/vm.py find "srt hyperframes"
 python scripts/vm.py info procedural-fish
-```
-
-Copy a complete project before editing or installing dependencies:
-
-```bash
 python scripts/vm.py copy procedural-fish ./work/procedural-fish
 ```
 
-## What is included
+For auto-motion and Remotion starter projects, `copy` restores the project-local `SKILL.md` files required by their runtime. Those restored files exist only in the writable project copy, never in the global collection.
 
-- **17 original root skills** covering Chladni particles, color reveals, prompt typing, fisheye focus, spotlight text, perspective illusions, logo motion, printed curtains, procedural fish, 3D tickers, candlestick charts, vinyl players, ruler progress, Earth routes, WeChat chat, animation principles, and brand launch films.
-- **`projects/org/`**: snapshots of all 19 public Vibe Motion repositories, including non-default fish variants and the alternate code-motion branch.
-- **`projects/renderers/`**: the external 3D-Chladni, WeChat 2D, and ruler-progress projects used by the render skills.
-- **`sound/`**: the personal `sound-skill` fork with an evolved portable local `SKILL.md`.
-- **`extensions/official/sound/`**: the official public sound skill.
-- **`extensions/local/`**: production orchestration, CC0 sound effects and mixing, motion B-roll, SAM 2 separation, three explainer styles, HyperFrames, GSAP, Remotion best practices, and optional Mobius-specific taste rules.
-- **`catalog/`**: complete skill index, project guide, and exact source revision records.
+## Layout
 
-See [PROJECTS.md](catalog/projects.md) for paths and startup notes, [repos.json](catalog/repos.json) for revisions, and [skills.json](catalog/skills.json) for every `SKILL.md`, including workflows embedded inside complete projects.
+- `branches/official/`: the 17 original effect branches plus official sound.
+- `branches/local/`: production orchestration, explainers, HyperFrames, audio, motion overlays, and QA.
+- `branches/sound/`: the personal evolved sound workflow.
+- `projects/org/`: all 19 organization repositories and selected variants.
+- `projects/renderers/`: Chladni, WeChat 2D, and ruler-progress source projects.
+- `catalog/`: the single registered entry, branch tree, source revisions, and legacy-path mapping.
 
-## Snapshots, not submodules
-
-Cloning this repository includes the bundled files; no submodule initialization is required. Dependencies, virtual environments, caches, rendered frames, credentials, and local outputs are intentionally excluded. Large desktop release binaries and unavailable paid sound packages are documented by their official release or acquisition links rather than fabricated or bypassed.
-
-After deliberately updating upstream source snapshots, update `catalog/repos.json` and run:
-
-```bash
-python scripts/vm.py catalog
-```
-
-This only rescans local `SKILL.md` files; it does not fetch or replace sources.
+See [PROJECTS.md](catalog/projects.md) for project startup notes and [skills.json](catalog/skills.json) for the structured branch tree.
 
 ## Licensing
 
-This is a multi-source collection. There is no single license covering every subproject. Each package retains its own license, README, third-party notices, trademarks, media restrictions, and attribution requirements. Do not treat a missing license as permission to redistribute or use a package commercially. Local extensions are not represented as official Vibe Motion projects.
+This is a multi-source collection with no single overarching license. Each package retains its own license, third-party notices, trademarks, media, font, music, model, and character terms. Local branches are not represented as official Vibe Motion projects.

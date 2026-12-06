@@ -180,7 +180,7 @@ Listing only parameters unique to this blueprint. For `PRESS_SCALE`, `BOUNCE_FAC
 
 ## Spring → Ease Selection
 
-Six distinct feels live in this scene; full mapping is in [SKILL.md](../SKILL.md). This blueprint's choices:
+Six distinct feels live in this scene; full mapping is in [SKILL.md](../GUIDE.md). This blueprint's choices:
 
 - Phase 1 editorial drop → `back.out(HEADLINE_BOUNCE)` (low bounce, ≤1.4)
 - Phase 2 cinematic ease → `power3.out`

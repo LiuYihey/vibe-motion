@@ -1,88 +1,103 @@
 ---
 name: vibe-motion
-description: Complete Vibe Motion collection for code-driven video, Remotion, Three.js, motion effects, sound, and production QA. Use when making or locating animations, promos, explainers, or rendered effects.
+description: One entry to the complete Vibe Motion tree for code-driven video, Remotion, Three.js, motion effects, sound, and production QA. Use when making or locating animations, promos, explainers, or rendered effects.
 ---
 
 # Vibe Motion
 
-This directory is both the `vibe-motion` skill and a self-contained collection. Use it as a router and source library, not as one rigid template.
+This is the only agent-registered skill in this collection. Everything under `branches/` and `projects/` is supporting documentation or source code. Read branch guides on demand; do not register, install, or invoke them as separate skills.
 
-## First steps
+## Routing protocol
 
-1. Resolve this skill's directory from the `SKILL.md` that was loaded. Keep all paths below relative to it.
-2. Identify the requested outcome, source material, output format, and whether an existing project must be modified.
-3. Read the matching specialist `SKILL.md` before executing its workflow. For a broad production request, start with `extensions/local/video-production/SKILL.md`.
-4. Use `catalog/skills.json` to search every available skill and `catalog/projects.md` to locate complete applications. `catalog/repos.json` records exact upstream revisions, compatibility edits, and excluded artifacts.
-5. Work in the user's project or a copied workspace. Do not install dependencies, render outputs, or edit scenes inside this shared collection unless the user explicitly asks to update it.
+1. Resolve this collection root from the loaded `SKILL.md`.
+2. Identify the requested outcome and source material.
+3. Read the selected branch's `GUIDE.md` and its referenced files before executing that workflow. For a broad app-promo or video-production request, start with `branches/local/video-production/GUIDE.md`.
+4. Use `python scripts/vm.py find "<keywords>"` to search branch descriptions and project READMEs. Use `catalog/skills.json` for the tree and `catalog/repos.json` for exact upstream revisions.
+5. Work in the user's project or a copied workspace. Never install dependencies, render into, or edit the shared collection unless the user explicitly asks to update it.
 
-`python scripts/vm.py find "<keywords>"` searches the catalog. `python scripts/vm.py info <id-or-path>` prints a source record. `python scripts/vm.py copy <project-id> <destination>` copies a complete project without Git metadata.
+`python scripts/vm.py copy <project-id> <destination>` copies a complete application to a writable workspace. For auto-motion and Remotion starter projects, it restores the project-local `SKILL.md` files that those runtimes require; those restored files exist only in the user's project copy, not in this global skill.
 
-## Choose a workflow
+## Tree
 
-| Request | Read first | Bundled implementation |
-| --- | --- | --- |
-| End-to-end app promo, feature video, social video, render QA, encoding | `extensions/local/video-production/SKILL.md` | `extensions/local/video-production/references/audit-scripts.md` |
-| Brand launch film from a website or official product assets | `brand-launch-video-star/SKILL.md` | `brand-launch-video-star/references/`, validation scripts |
-| Product demo with a calm, high-energy, or one-take style | `extensions/local/explainer-default/SKILL.md`, `explainer-high-energy/SKILL.md`, or `explainer-engaging/SKILL.md` | Renderer instructions embedded in each skill |
-| Long explanation, technical mechanism, data flow, UI operation, shot library | `projects/org/remotion-code-motion-explainer/SKILL.md` | 63-shot library, compositions, references, validation tools |
-| SRT to automatically generated multi-scene video | `projects/org/auto-motion/PROMPT.md` and `README.md` | `projects/org/auto-motion/` including its HyperFrames workflows |
-| HTML/HyperFrames composition, captions, narration, transitions | `extensions/local/hyperframes/SKILL.md`; CLI in `hyperframes-cli`; media in `hyperframes-media` | Complete local HyperFrames guidance; another version is embedded in auto-motion |
-| Remotion project, deterministic frames, compositions, rendering | `extensions/local/remotion-best-practices/SKILL.md` | `projects/org/create-vibe-motion/`, `projects/org/remotion-starter/` |
-| Three.js deterministic 3D scaffold | `projects/org/create-vibe-motion-3d/README.md` | `projects/org/create-vibe-motion-3d/` |
-| Logo image to clean SVG and animated reveal | `pixel2motion/SKILL.md` | Vector fitting, motion, capture, and QA scripts |
-| Animation feels stiff, mechanical, unclear, or weightless | `disney-animation-rule-skill/SKILL.md` | Twelve principles and implementation patterns |
-| Existing talking-head footage with synchronized graphic overlays | `extensions/local/motion-broll/SKILL.md` | Full engine, scripts, fonts, and examples |
-| Separate a subject from video background | `extensions/local/object-separation/SKILL.md` | SAM 2 workflow |
-| Sound-effect search and download | `sound/SKILL.md` (personal evolved edition) or `extensions/official/sound/SKILL.md` | Freesound scripts and setup references |
-| Complete sound pass, beat matching, mix and loudness evidence | `extensions/local/sound-effects/SKILL.md` | 100+ CC0 effects, manifest, analysis and mixing scripts |
-| Mobius Agent / 大肥鱼-specific promo or screenshot work | `extensions/local/mobius-promo-taste/SKILL.md` | Product-specific taste rules; use with video-production |
+```text
+vibe-motion/
+├── SKILL.md                 # sole registration and router
+├── branches/
+│   ├── official/           # 17 original effect skills + official sound
+│   ├── local/              # production, explainers, HyperFrames, audio, QA
+│   └── sound/              # personal evolved sound workflow
+├── projects/
+│   ├── org/                # all 19 organization repositories and variants
+│   └── renderers/          # external Chladni, WeChat, and ruler projects
+├── scripts/vm.py           # find, info, copy, doctor, cleanup, catalog
+└── catalog/                # branch tree, sources, revisions, migration records
+```
+
+## Production and explanation
+
+| Request | Read |
+| --- | --- |
+| End-to-end app promo, feature video, social video, QA, encoding | `branches/local/video-production/GUIDE.md` |
+| Brand launch film from an official website or product assets | `branches/official/brand-launch-video-star/GUIDE.md` |
+| Calm 45–90s product demo | `branches/local/explainer-default/GUIDE.md` |
+| 12–20s high-energy promo | `branches/local/explainer-high-energy/GUIDE.md` |
+| 10–30s one-take product journey | `branches/local/explainer-engaging/GUIDE.md` |
+| Long technical explanation, UI flow, mechanism, shot library | `projects/org/remotion-code-motion-explainer/GUIDE.md` |
+| SRT to multi-scene video | `projects/org/auto-motion/PROMPT.md` and `README.md` |
+| HTML/HyperFrames, captions, narration, transitions | `branches/local/hyperframes/GUIDE.md`, then `hyperframes-cli/GUIDE.md` and `hyperframes-media/GUIDE.md` as needed |
+| Remotion implementation rules | `branches/local/remotion-best-practices/GUIDE.md` |
+| Remotion scaffold or workbench | `projects/org/create-vibe-motion/` or `projects/org/remotion-starter/` |
+| Three.js deterministic scaffold | `projects/org/create-vibe-motion-3d/README.md` |
+| Logo raster to SVG and motion | `branches/official/pixel2motion/GUIDE.md` |
+| Stiff, mechanical, unclear, or weightless animation | `branches/official/disney-animation-rule-skill/GUIDE.md` |
+| Talking-head footage with motion overlays | `branches/local/motion-broll/GUIDE.md` |
+| Subject separation or rotoscoping | `branches/local/object-separation/GUIDE.md` |
+| Sound-effect search | `branches/sound/GUIDE.md` or `branches/official/sound/GUIDE.md` |
+| Beat matching, mixing, loudness and sound QA | `branches/local/sound-effects/GUIDE.md` |
+| Mobius Agent / 大肥鱼-specific work | `branches/local/mobius-promo-taste/GUIDE.md` only for that product |
 
 ## Rendered effects
 
-For each row, read the skill at the listed path and then use the matching project in `projects/`. The project contains the source, assets, and package files; the skill contains the effect-specific parameters and acceptance rules.
+Read the effect guide in `branches/official/<name>/GUIDE.md`, then use the matching project where listed.
 
-| Effect | Skill | Project |
-| --- | --- | --- |
-| 3D Chladni particles, audio-reactive sand, cosmic web | `3d-chladni-render/` | `projects/renderers/3d-chladni/` |
-| Black-and-white to color reveal, Live Photo and motion photo | `colorize/` | `projects/org/colorize/` |
-| Claude-style prompt typing animation | `claude-typer/` | `projects/org/claude-typer/` |
-| Fisheye, moire, vignette, focus push and highlighted label | `fisheye-motion/` | `projects/org/fisheye-motion/` |
-| Swinging spotlight over text | `light-spotlight-render/` | Template and scripts inside the skill |
-| Japanese flat-to-3D perspective illusion | `perspective-illusion/` | Templates and scripts inside the skill |
-| Printed image or text woven into interactive curtain strands | `printed-curtain-render/` | p5.js template inside the skill |
-| Procedural looping fish | `procedural-fish-render/` | `projects/org/procedural-fish/` |
-| Infinite 3D photo wall and vertical ticker | `remotion-3d-ticker/` | `assets/VerticalTicker.tsx` in the skill |
-| Animated financial candlestick chart | `remotion-candlestick/` | Skill instructions and demo data workflow |
-| Vinyl record and music player | `remotion-vinyl-player/` | `assets/VinylPlayer.tsx` in the skill |
-| Ruler progress animation | `ruler-progress-render/` | `projects/renderers/ruler-progress-animator/` |
-| Three.js Earth routes and globe flight | `threejs-earth-render/` | `projects/org/threejs-earth/` |
-| WeChat-style 2D chat animation | `wechat-2d-render/` | `projects/renderers/wechat-2d/` |
+| Effect | Branch / project |
+| --- | --- |
+| 3D Chladni particles, audio-reactive sand, cosmic web | `3d-chladni-render/`; `projects/renderers/3d-chladni/` |
+| Black-and-white to color reveal, Live Photo, motion photo | `colorize/`; `projects/org/colorize/` |
+| Claude-style prompt typing | `claude-typer/`; `projects/org/claude-typer/` |
+| Fisheye, moire, vignette, focus push and label | `fisheye-motion/`; `projects/org/fisheye-motion/` |
+| Swinging spotlight over text | `light-spotlight-render/`; template in branch |
+| Japanese flat-to-3D perspective illusion | `perspective-illusion/`; templates in branch |
+| Artwork or text woven into curtain strands | `printed-curtain-render/`; p5.js template in branch |
+| Procedural looping fish | `procedural-fish-render/`; `projects/org/procedural-fish/` |
+| Infinite 3D photo wall | `remotion-3d-ticker/`; TSX asset in branch |
+| Animated financial candlestick chart | `remotion-candlestick/` |
+| Vinyl record and music player | `remotion-vinyl-player/`; TSX asset in branch |
+| Ruler progress | `ruler-progress-render/`; `projects/renderers/ruler-progress-animator/` |
+| Earth routes and globe flight | `threejs-earth-render/`; `projects/org/threejs-earth/` |
+| WeChat-style 2D chat | `wechat-2d-render/`; `projects/renderers/wechat-2d/` |
 
-Additional complete works and references:
+Additional complete works: `projects/org/hoverslam/` for soft-body physics and cold-gas landing; `threejs-boids-aquarium/`, `threejs-boids-bait-ball/`, and `threejs-boids-bait-particles/` for fish variants; `cursorswam/` and `jumping-clawd/` for browser extensions; `website/` and `github-profile/` for organization assets.
 
-- `projects/org/hoverslam/`: XPBD soft-body vehicle simulation, cold-gas propulsion, MPC/PPO experiments, and film tools.
-- `projects/org/threejs-boids-aquarium/`: interactive fish tank.
-- `projects/org/threejs-boids-bait-ball/` and `projects/org/threejs-boids-bait-particles/`: distinct bait-ball branches.
-- `projects/org/cursorswam/`: multiplayer-cursor page rebuild Chrome extension.
-- `projects/org/jumping-clawd/`: browser extension game.
-- `projects/org/website/`: official Vibe Motion static website.
-- `projects/org/github-profile/`: organization profile and invitation automation.
-- `projects/org/remotion-code-motion-explainer-semantic/`: alternate semantic-motion branch, kept separate from the main edition.
+## Execution and licensing
 
-## Execution rules
+- Keep frames deterministic from `frame`, `fps`, `props`, time, and seeded data. Do not introduce cross-frame mutable state or unseeded randomness.
+- Inspect source assets and representative rendered frames. A successful clone or dependency install is not visual validation.
+- Some older helper scripts still clone upstream repositories. Prefer a copied local project and its package commands; never let an update discard user edits.
+- Keep dependencies, caches, credentials, and render outputs out of this shared collection.
+- Each package retains its own license and third-party asset terms. Check `LICENSE`, `THIRD_PARTY_NOTICES`, and `LICENSES` before redistribution or commercial use. Local branches are not official Vibe Motion projects.
 
-- Preserve deterministic rendering: derive frames from `frame`, `fps`, `props`, time, and seeded data. Do not introduce timers, mutable cross-frame state, or unseeded randomness.
-- Inspect actual source assets and rendered representative frames. Downloading or cloning a project is not validation that the requested output looks correct.
-- Install only the dependencies required by the selected project. Node package managers and Python virtual environments are project-local choices; do not execute unknown lifecycle scripts without reviewing them when the source is unfamiliar.
-- Some older helper scripts still clone or update upstream repositories. When using the bundled source instead, copy it to the workspace and invoke its package commands directly, or adapt the helper's workspace/repository options. Never let an update discard the user's local edits.
-- Keep rendered videos, frame sequences, `node_modules`, virtual environments, caches, and credentials out of this collection. Use the user's output directory and archive superseded renders rather than deleting useful evidence.
-- Check the license and third-party asset terms in each project and `THIRD_PARTY_NOTICES` or `LICENSES` directory. Source availability does not permit every reuse of trademarks, demo media, characters, music, or non-commercial assets.
-- `catalog/repos.json` distinguishes organization repositories, external renderer dependencies, personal forks, and local extensions. Do not claim that local extensions are official Vibe Motion projects.
+## Single-entry maintenance
 
-## Installation and update
+Run `python scripts/vm.py doctor --skills-root "<agent-skills-dir>"` to detect extra `SKILL.md` files or legacy sibling directories.
 
-For all agents that read the shared skills directory, this repository belongs at `~/.agents/skills/vibe-motion/`. On this Windows machine that is `C:\Users\ASUS\.agents\skills\vibe-motion`.
+When upgrading an older installation that had separate sibling directories such as `threejs-earth-render`, first update this checkout, then preview cleanup:
 
-The original individual skills also remain at the repository root. If they are installed as separate top-level skills, keep those copies synchronized from this repository when updating.
+```bash
+python scripts/vm.py cleanup-installed --skills-root "~/.agents/skills"
+python scripts/vm.py cleanup-installed --skills-root "~/.agents/skills" --apply --include-modified
+```
 
-To refresh the catalog after adding or removing a `SKILL.md`, run `python scripts/vm.py catalog`. This scans the current collection and does not fetch anything. Upstream source snapshots are updated separately and intentionally; read `catalog/repos.json` before replacing them.
+`--apply` moves recognized legacy directories to a timestamped backup outside the skills root; it does not delete them. By default, only directories whose `SKILL.md` matches the archived old edition are moved. Same-name modified copies are left for review; pass `--include-modified` only after confirming they are old Vibe copies you want to back up. Repeat for every agent-specific skills directory on the machine. Restart or reload the agent afterward because skill inventories are usually computed at startup.
+
+After changing the branch tree, run `python scripts/vm.py catalog`. This only rebuilds `catalog/skills.json` and source metadata; it does not fetch upstream content.

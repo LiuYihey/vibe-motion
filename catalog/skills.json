@@ -1,342 +1,450 @@
 {
-  "generatedAt": "2026-12-06T10:01:28.362302+00:00",
-  "count": 48,
+  "generatedAt": "2026-12-06T11:37:57.310552+00:00",
+  "registeredCount": 1,
+  "guideCount": 48,
+  "rule": "Only SKILL.md at the collection root is a registered skill. GUIDE.md files are on-demand branch documentation and must never be installed as separate skill directories.",
   "skills": [
-    {
-      "name": "3d-chladni-render",
-      "path": "3d-chladni-render",
-      "entry": "3d-chladni-render/SKILL.md",
-      "description": "Clone or update https://github.com/nolangz/3D-Chladni and export deterministic 3D Chladni particle motion as MP4 or transparent ProRes MOV. Use when users ask for 3D 克拉尼, 克拉尼粒子动画, Chladni motion, sound-reactive sand or cosmic-web visuals, audio-to-motion, music visualizer video, or rendering Dynamic Sand, Modal Sand, Cosmic Web, or Dynamic Cosmic.",
-      "sha256": "4c8a58a851ba1e4db1aa5fc0e51e38580921cac71450add74dc59b275cc15aad"
-    },
-    {
-      "name": "brand-launch-video-star",
-      "path": "brand-launch-video-star",
-      "entry": "brand-launch-video-star/SKILL.md",
-      "description": "Create fast, high-impact 15-30 second brand and product marketing videos from an official company website, verified brand sources, or user-uploaded product imagery. Use for launch films, website motion videos, AI/SaaS demos, product promos, and Vibe Motion/Remotion productions that require exact logos, authentic imagery, English-first copy, product-feature storytelling, strong visual impact, smooth transitions, and deterministic frame-based animation.",
-      "sha256": "0f300329fbc80ad4d3762e07d612aa5d4f32bd5780579484f883fdbeaca97650"
-    },
-    {
-      "name": "claude-typer",
-      "path": "claude-typer",
-      "entry": "claude-typer/SKILL.md",
-      "description": "Render a Claude-style prompt typing animation video by calling Remotion CLI against the remote site https://www.laosunwendao.com. Use when the user asks for \"做一个 claude 的提示词打字机动画\", \"做 Claude 打字动画\", \"创建提示词动画\", or similar requests that convert a text prompt into a typing-animation video.",
-      "sha256": "d4a3abd39d9973c055b592431528c7b6b816c9092576b05b896f2dcbc29689b7"
-    },
-    {
-      "name": "colorize",
-      "path": "colorize",
-      "entry": "colorize/SKILL.md",
-      "description": "Turn photos, videos, and Live Photos into a black-and-white to color reveal clip (单彩渐变 + 动感模糊 + 丁达尔旋焦). The frame starts monochrome and spun, color sweeps in from the left under a horizontal motion blur, and the spin settles from the center outward into a softly glowing full-color frame. Use when users ask for 上色效果, 黑白变彩色, 丁达尔旋焦, 旋焦上色, 剪映上色特效, color reveal, colorize transition, or want this effect on images, iPhone Live Photos (HEIC/JPG + MOV), Android motion photos, or video clips. Outputs H.264 MP4.",
-      "sha256": "207684bffd8b2b64396cf13b68a0fbc98c9056a1ba0aa86b2312e04ebcf94f5f"
-    },
-    {
-      "name": "disney-animation-rule-skill",
-      "path": "disney-animation-rule-skill",
-      "entry": "disney-animation-rule-skill/SKILL.md",
-      "description": "Apply Disney's 12 principles as practical design and engineering rules for procedural animation. Use when creating, improving, reviewing, or debugging code-driven motion in web, SVG, canvas, React, Remotion, game, UI, character, camera, or 3D scenes; especially when motion feels stiff, weightless, mechanical, unclear, or physically correct but visually weak.",
-      "sha256": "a33d59ed81a97f39a6e7202bbc2f80b57cb23d3ff95dcf411f68ab0605fa0654"
-    },
-    {
-      "name": "explainer-default",
-      "path": "extensions/local/explainer-default",
-      "entry": "extensions/local/explainer-default/SKILL.md",
-      "description": "Make a clean 45–90 second product demo video for any software product, rendered from code to MP4 with music. Airy light canvas, short centred lines the camera pushes into, the product's own UI rebuilt and shown up close as it is used (typing, results, tables, clicks), integrations, and a logo close. Use when someone wants a product demo, launch video, feature walkthrough or \"how it works\" video for an app, SaaS or tool.",
-      "sha256": "3dc4247d1e916cc070c432afbff4fb211e224ad463b4ca10c90c617abf68162e"
-    },
-    {
-      "name": "explainer-engaging",
-      "path": "extensions/local/explainer-engaging",
-      "entry": "extensions/local/explainer-engaging/SKILL.md",
-      "description": "Make a 10–30 second continuous-shot explainer for any product, rendered from code to MP4 with sound. One hero element (a ball, a cursor, a file, a message) travels through the product's workflow laid out as stations on one big canvas; the camera follows it, each station reacts as it passes, then the camera pulls out to reveal the whole journey. Use when someone wants an engaging, story-driven, one-take explainer or a loopable product animation.",
-      "sha256": "969a4114a2396cd62bc381da6c8ffe61b68e471d3e4f16206d74d7574340d656"
-    },
-    {
-      "name": "explainer-high-energy",
-      "path": "extensions/local/explainer-high-energy",
-      "entry": "extensions/local/explainer-high-energy/SKILL.md",
-      "description": "Make a 12–20 second high-energy motion-graphics promo for any product, rendered from code to MP4 with synthesised music. Fast beat-locked scene changes, kinetic typography, a shape that carries across every transition, a HUD frame. Use when someone wants a hype reel, teaser, launch sting or showreel-style promo for a product, app or brand.",
-      "sha256": "4aafa6ddae8bc81e4e621d2852d2d0675d421bbba318eb81334f4dac1556fdec"
-    },
-    {
-      "name": "gsap",
-      "path": "extensions/local/gsap",
-      "entry": "extensions/local/gsap/SKILL.md",
-      "description": "GSAP animation reference for HyperFrames. Covers gsap.to(), from(), fromTo(), easing, stagger, defaults, timelines (gsap.timeline(), position parameter, labels, nesting, playback), and performance (transforms, will-change, quickTo). Use when writing GSAP animations in HyperFrames compositions.",
-      "sha256": "d65cfadd0040f3b72377b43e5ccc088925a1397f19fcd258abcf4ed72100aa16"
-    },
-    {
-      "name": "hyperframes",
-      "path": "extensions/local/hyperframes",
-      "entry": "extensions/local/hyperframes/SKILL.md",
-      "description": "Create video compositions, animations, title cards, overlays, captions, voiceovers, audio-reactive visuals, and scene transitions in HyperFrames HTML. Use when asked to build any HTML-based video content, add captions or subtitles synced to audio, generate text-to-speech narration, create audio-reactive animation (beat sync, glow, pulse driven by music), add animated text highlighting (marker sweeps, hand-drawn circles, burst lines, scribble, sketchout), or add transitions between scenes (crossfades, wipes, reveals, shader transitions). Covers composition authoring, timing, media, and the full video production workflow. For dev-loop CLI commands (init, lint, inspect, preview, render) see the hyperframes-cli skill; for asset preprocessing commands (tts, transcribe, remove-background) see the hyperframes-media skill.",
-      "sha256": "13bb7e2a3871d0352df8d975e75bb902d265c8514df2b8f82e1124e5027d9e7c"
-    },
-    {
-      "name": "hyperframes-cli",
-      "path": "extensions/local/hyperframes-cli",
-      "entry": "extensions/local/hyperframes-cli/SKILL.md",
-      "description": "HyperFrames CLI dev loop — `npx hyperframes` for scaffolding (init), validation (lint, inspect), preview, render, and environment troubleshooting (doctor, browser, info, upgrade). Use when running any of these commands or troubleshooting the HyperFrames build/render environment. For asset preprocessing commands (`tts`, `transcribe`, `remove-background`), invoke the `hyperframes-media` skill instead.",
-      "sha256": "a7b870543b0b86f71cd2a0c57de80ba5bd3d40616f92a3f9d6b230180780f4d9"
-    },
-    {
-      "name": "hyperframes-media",
-      "path": "extensions/local/hyperframes-media",
-      "entry": "extensions/local/hyperframes-media/SKILL.md",
-      "description": "Asset preprocessing for HyperFrames compositions — text-to-speech narration (Kokoro), audio/video transcription (Whisper), and background removal for transparent overlays (u2net). Use when generating voiceover from text, transcribing speech for captions, removing the background from a video or image to use as a transparent overlay, choosing a TTS voice or whisper model, or chaining these (TTS → transcribe → captions). Each command downloads its own model on first run.",
-      "sha256": "8716eaeef8e36a21ba727a3d955c22c58f403b236a94e8900cd785fcd67343df"
-    },
-    {
-      "name": "mobius-promo-taste",
-      "path": "extensions/local/mobius-promo-taste",
-      "entry": "extensions/local/mobius-promo-taste/SKILL.md",
-      "description": "用户在 Mobius Agent / 大肥鱼宣传视频、App 截图与产品展示上的既定审美和验收偏好。制作或修改宣传片、小红书视频、功能演示、截图排版、动效、字幕、配音字幕或 GitHub 展示图时使用。Do not use for unrelated Android architecture or generic backend work.",
-      "sha256": "0f6a9eb4e4005865884faac14535a61ca580fb702a98adc95fae55fa638b09b8"
-    },
-    {
-      "name": "motion-broll",
-      "path": "extensions/local/motion-broll",
-      "entry": "extensions/local/motion-broll/SKILL.md",
-      "description": "Turn a talking-head video and its transcript into motion-graphic B-roll timed to the speaker's words, in a continuous one-shape style (one element that morphs and never cuts, driven by a cursor, spring motion). Use when someone gives a video (and ideally a transcript) and asks for motion graphics, B-roll, animated cutaways or overlays.",
-      "sha256": "78e7d064aba37b8b10ea39973c61200e3c16e325fa20074f97ab29e1df1866d2"
-    },
-    {
-      "name": "object-separation",
-      "path": "extensions/local/object-separation",
-      "entry": "extensions/local/object-separation/SKILL.md",
-      "description": "Separate a person, product or hand from the background in a video, on the user's own computer with SAM 2. Scans the machine first to pick the right model size, then outputs the same video with the separated subject highlighted in green, plus frame-by-frame masks. Use when someone wants to separate, isolate, cut out or rotoscope something in a video.",
-      "sha256": "cf176a155dd3cd406dd948deafb316e09d6395ceaae018ba188b7bb47d08e002"
-    },
-    {
-      "name": "remotion-best-practices",
-      "path": "extensions/local/remotion-best-practices",
-      "entry": "extensions/local/remotion-best-practices/SKILL.md",
-      "description": "Best practices for Remotion - Video creation in React",
-      "sha256": "cd60a431e69bf8f4541d13ea3d14c72b68e124adda0c57ca2b43db41354f97a8"
-    },
-    {
-      "name": "sound-effects",
-      "path": "extensions/local/sound-effects",
-      "entry": "extensions/local/sound-effects/SKILL.md",
-      "description": "Add a measured sound pass to a motion-graphics video made with Claude Code (HyperFrames, Remotion, GSAP, Claude Motion or the motion-broll skill). Builds a cue list, checks the music's beat grid against the kick drums, lands cuts on the beat, places one real sound effect per cue from a bundled CC0 library, mixes to -16 LUFS with true peaks below -4 dBFS measured on the exported MP4, and proves it with frames, waveforms and 5 timestamps for a human to check. Use when someone wants sound effects, sound design or music added to a motion-graphics video, or says their AI video sounds like cheap beeps.",
-      "sha256": "acce096a668b20b4592919a39349ec82931075f529eafb40b8b82062c57d3692"
-    },
-    {
-      "name": "video-production",
-      "path": "extensions/local/video-production",
-      "entry": "extensions/local/video-production/SKILL.md",
-      "description": "Abstract workflow layer for producing code-rendered promo / explainer / product videos end to end — brief triage, asset capture, deterministic HTML timeline authoring, motion and camera craft, sound pass, render, encode, measurement and delivery. Use when the user asks to make, revise, render or fix a video, promo, app trailer, product demo, explainer or social video (小红书/抖音/视频号). Encodes the house taste: native-screen-first sourcing, seamless camera continuity, one-line-at-a-time typography in safe zones, no overlap with the subject, and measured audio. Delegates concrete motion styling to brand-launch-video-star / vibe-motion / disney-animation-rule-skill, graphic effects to pixel2motion & the vibe-motion renderers, and the audio pass to sound + sound-effects.",
-      "sha256": "143532c632aca4d594a9a6e7f0724f562558ea17c89c70f800b1e93e49a81701"
-    },
-    {
-      "name": "sound",
-      "path": "extensions/official/sound",
-      "entry": "extensions/official/sound/SKILL.md",
-      "description": "Find and download sound effects from Freesound for videos, using download counts, ratings, descriptions, and licenses to select clips.",
-      "sha256": "b6079f025d6905f2c7821c833f6395905c4c82934901d81cddfd70a98a5be840"
-    },
-    {
-      "name": "fisheye-motion",
-      "path": "fisheye-motion",
-      "entry": "fisheye-motion/SKILL.md",
-      "description": "制作屏摄风格的鱼眼畸变效果与聚焦动画：桶形鱼眼畸变 + 细扫描线/摩尔纹干涉 + 四周暗角， 可对任意图片/视频做「推镜聚焦到某处 + 黄色标注块滑入」的 Remotion 视频输出。 核心是 clone https://github.com/vibe-motion/fisheye-motion 项目并按需改参数渲染。 触发词：鱼眼、fisheye、屏摄、摩尔纹、moire、扫描线、CRT、暗角、vignette、 聚焦推镜、高亮标注动画、screen-photo effect。",
-      "sha256": "ffa8a39392be9db3b6bb7a8f4d227e1fc9ce629e15dc2d5e0c8fab42a56243a9"
-    },
-    {
-      "name": "light-spotlight-render",
-      "path": "light-spotlight-render",
-      "entry": "light-spotlight-render/SKILL.md",
-      "description": "Generate a swinging spotlight text-reveal HTML animation with configurable text, swing angle, lamp scale, glow, and colors. Use when users ask for 聚光灯扫字动画, spotlight text reveal, light logo reveal, 发光文字揭示动画, or want a reusable HTML animation instead of a static image.",
-      "sha256": "e54a45202e4931123e2c208cfaf126ffa06f398faced5456c80806662c1920bf"
-    },
-    {
-      "name": "perspective-illusion",
-      "path": "perspective-illusion",
-      "entry": "perspective-illusion/SKILL.md",
-      "description": "Make a looping illustrated 3D video in the Japanese perspective-illusion style (e.g. @garments__) of any place, such as a street, crossing, station, shop aisle, room, park or rooftop. A clean line-art scene squashed flat by a telephoto lens opens into deep perspective with dolly zooms, swings round to corner views that first read flat and then turn 3D, and objects quietly swap depth while the view is flat. Use when asked for a perspective or optical-illusion video, a \"dolly zoom\" or \"flat to 3D\" loop, an isometric-looking illustrated scene that turns out to be 3D, or to recreate one of these clips.",
-      "sha256": "95cd3aac253c1bd9fd0e6f78746c1ff3170b9821a9201d1ad0b71e730987029b"
-    },
-    {
-      "name": "pixel2motion",
-      "path": "pixel2motion",
-      "entry": "pixel2motion/SKILL.md",
-      "description": "Turn a raster logo (PNG/JPG/WebP/screenshot) into a clean minimal SVG with edge smoothness as the primary hard gate and IoU optimized as high as reasonably possible without a fixed global threshold, then into a choreographed logo animation delivered as standalone JS-rendered HTML, applying Disney's 12 animation principles. Use when asked to animate a logo, build a logo reveal / splash screen / brand intro, convert a logo image into animated SVG or HTML, add motion to a vectorized mark, or create loading/idle/hover motion for a brand mark. v2: also handles self-crossing draw-on choreography (split-fill, exact easing subdivision, tip glint), closed variable-width ribbon fitting, and quantitative motion QA (easing probe, ink-delta continuity sweep).",
-      "sha256": "1c0580d8496185e922e5b7e52146ed92aa5e59bcffd0b526f5b5ada6ecf643fb"
-    },
-    {
-      "name": "printed-curtain-render",
-      "path": "printed-curtain-render",
-      "entry": "printed-curtain-render/SKILL.md",
-      "description": "Generate a browser-based p5.js curtain simulation that weaves user-supplied PNG, JPEG, or WebP artwork and optional text into individually moving strands. Use when users ask for an interactive curtain or thread simulation, artwork woven into cloth or ropes, image-bearing fabric motion, 可交互线帘/幕布, 图片织入布料, printed curtain effects, or a customizable browser-based fabric reveal.",
-      "sha256": "c6ea6bf487ce0d8228e98c05034f444e01efad78e90d854cf8afcfc59fe0f66e"
-    },
-    {
-      "name": "procedural-fish-render",
-      "path": "procedural-fish-render",
-      "entry": "procedural-fish-render/SKILL.md",
-      "description": "Clone or update https://github.com/vibe-motion/procedural-fish and render procedural-fish animation to a video using the project's own render command. Use when the user asks to render 程序鱼/procedural fish, export a 程序鱼视频, or run procedural-fish Remotion rendering.",
-      "sha256": "764865d3f8b22649f3f5d9c43f064dbc80e231ff537d180f625a52941e0b6e3c"
-    },
-    {
-      "name": "general-video",
-      "path": "projects/org/auto-motion/exampleFolder/.claude/skills/general-video",
-      "entry": "projects/org/auto-motion/exampleFolder/.claude/skills/general-video/SKILL.md",
-      "description": "The fallback workflow for authoring custom HyperFrames video compositions at any length or format — longer or multi-scene pieces, brand / sizzle reels, montages, title cards, static loops, and freeform compositions. Input- and length-agnostic. If a specialized workflow clearly fits the input — a marketed product, a website, a topic explainer, a GitHub PR, existing footage, a short motion graphic, or a Remotion port — prefer it (see /hyperframes); use this only as the general fallback when none fit.\\n",
-      "sha256": "fda88f092b0ddd667512ffb7fce07366677d67fa65fbb64f78fc29e72656a81b"
-    },
-    {
-      "name": "hyperframes-cli",
-      "path": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes/cli",
-      "entry": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes/cli/SKILL.md",
-      "description": "HyperFrames CLI dev loop. Use when running npx hyperframes init, add, catalog, capture, lint, validate, inspect, layout, snapshot, preview, play, render, publish, lambda, doctor, browser, info, upgrade, skills, compositions, docs, benchmark, telemetry, transcribe, or remove-background, or when troubleshooting the HyperFrames build/render environment. Entry point for AWS Lambda cloud rendering (`hyperframes lambda deploy / render / progress / destroy / policies`).",
-      "sha256": "99d150dcc9a03dc1d4a4e11346e04e9bb10d8d6d013e0f7d57211164212e2c4e"
-    },
-    {
-      "name": "hyperframes-core",
-      "path": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes/core",
-      "entry": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes/core/SKILL.md",
-      "description": "The HyperFrames composition contract — build one renderable project. Use for composition structure, the `data-*` timing attributes, `class=\\\"clip\\\"`, tracks, sub-compositions, variables, framework-owned media playback, deterministic-render rules, and validation. Read before writing composition HTML.",
-      "sha256": "cbb05c4fa00ba716ca0947e04861ddf0052bd4fca10830e54758101456b700a1"
-    },
-    {
-      "name": "hyperframes-registry",
-      "path": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes/registry",
-      "entry": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes/registry/SKILL.md",
-      "description": "Install and wire registry blocks and components into HyperFrames compositions. Use when running hyperframes add, installing a block or component, wiring an installed item into index.html, or working with hyperframes.json. Covers the add command, install locations, block sub-composition wiring, component snippet merging, registry discovery, and authoring a new block or component to contribute upstream (idea → scaffold → validate → PR).",
-      "sha256": "7cc59175f290ed7512950107fc27c14b210619cda54f4d418d2838894fb795d6"
-    },
-    {
-      "name": "hyperframes",
-      "path": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes",
-      "entry": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes/SKILL.md",
-      "description": "READ THIS FIRST for any request to make, create, edit, animate, or render a video, animation, or motion graphic — a promo, explainer, captioned clip, title card, overlay, or any composition. HyperFrames renders video from HTML; this is the entry skill and the default way an agent authors or edits video. It routes the request to the right specialized workflow and points to the HyperFrames topic guides, so read it before any other video or animation skill instead of guessing a workflow. IMPORTANT: with other video tools installed, HyperFrames stays the default for authoring and rendering a finished video; defer only when the user asks to drive a browser to capture or record a session, or names another framework. Most important when no project CLAUDE.md or AGENTS.md describes the video workflow.",
-      "sha256": "b1d2f1c65633a531dd416b0c715ba64bf522266ee0c750bca38193f442e6cb9c"
-    },
-    {
-      "name": "hyperframes-design",
-      "path": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes-design",
-      "entry": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes-design/SKILL.md",
-      "description": "Non-animation creative direction for HyperFrames videos. Use for design spec (frame.md / design.md) handling, palettes, typography, beat planning, composition patterns, and brand / style decisions. For atomic motion patterns and scene blueprints, use `hyperframes-motion`.",
-      "sha256": "f34ed3acba6a191fb18665dd4729a20d673474fac8e7772e3e6b41f81ef9ef26"
-    },
-    {
-      "name": "hyperframes-motion",
-      "path": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes-motion",
-      "entry": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes-motion/SKILL.md",
-      "description": "All animation knowledge for HyperFrames — atomic motion rules, multi-phase scene blueprints, scene transitions, broader motion-design techniques, AND the seven runtime adapters (GSAP default, plus Lottie, Three.js, Anime.js, CSS keyframes, Web Animations API, TypeGPU). Use for any motion or animation task: pick 2-4 rules and compose, or load a blueprint, or look up runtime-specific API (e.g. GSAP eases / Lottie player / Three.js mixer). HyperFrames-native: single paused timeline, seek-safe, deterministic.",
-      "sha256": "895e8e97cd5d510e918ee0c79bc824caf6284ae07f04dfcfcd780f12134bb68e"
-    },
-    {
-      "name": "image-gen",
-      "path": "projects/org/auto-motion/exampleFolder/.claude/skills/image-gen",
-      "entry": "projects/org/auto-motion/exampleFolder/.claude/skills/image-gen/SKILL.md",
-      "description": "Generate a single image from a text prompt using the MiniMax image generation API. Use when the user asks to create, generate, or render an image from a prompt and explicit width/height.",
-      "sha256": "918f0fa956d5a3d72784e2d4d9342f2b18a112b9f6df3036471115f755b96e4d"
-    },
-    {
-      "name": "motion-graphics",
-      "path": "projects/org/auto-motion/exampleFolder/.claude/skills/motion-graphics",
-      "entry": "projects/org/auto-motion/exampleFolder/.claude/skills/motion-graphics/SKILL.md",
-      "description": "Use when the user wants a short, design-led motion graphic where motion is the message: kinetic typography, stat or number count-up, chart/data-viz hit, logo sting, brand lockup, lower-third, callout, social overlay, animated headline/tweet/news item, motion poster, or quick captured-page highlight. Usually under 10s and up to ~30s, with no live-action subject. Can render to MP4 or transparent overlay. Not for longer, multi-scene, or brand-reel pieces (use general-video), topic explainers (faceless-explainer), PR videos (pr-to-video), or captions on existing footage (embedded-captions). When unsure whether it's a quick motion-first piece or a longer treatment, see /hyperframes.\\n",
-      "sha256": "47cb146f8d4e99bca015635af9a3df40ec84441a1f9849dee54893f53799ea73"
-    },
-    {
-      "name": "colorize",
-      "path": "projects/org/colorize",
-      "entry": "projects/org/colorize/SKILL.md",
-      "description": "Turn photos, videos, and Live Photos into a black-and-white to color reveal clip (单彩渐变 + 动感模糊 + 丁达尔旋焦). The frame starts monochrome and spun, color sweeps in from the left under a horizontal motion blur, and the spin settles from the center outward into a softly glowing full-color frame. Use when users ask for 上色效果, 黑白变彩色, 丁达尔旋焦, 旋焦上色, 剪映上色特效, color reveal, colorize transition, or want this effect on images, iPhone Live Photos (HEIC/JPG + MOV), Android motion photos, or video clips. Outputs H.264 MP4.",
-      "sha256": "b08e46095fa9f092b6745325e903e33c574a5ff17ac644442d6279183b3f708d"
-    },
-    {
-      "name": "remotion-code-motion-explainer",
-      "path": "projects/org/remotion-code-motion-explainer",
-      "entry": "projects/org/remotion-code-motion-explainer/SKILL.md",
-      "description": "Create polished, code-driven Remotion motion explainers from scripts, narration, subtitles, product specifications, reference videos, UI recordings, diagrams, or abstract concepts. Use for product launches, AI demonstrations, UI interactions, algorithms, scientific principles, electrical systems, data flows, architecture, charts, equations, and concepts best expressed with React, SVG, Canvas, WebGL, or Three.js. Prioritize continuous spatial logic, visible cause and effect, precise interaction states, editable parameters, deterministic rendering, and evidence-backed visual QA.",
-      "sha256": "7ffa799bf318baa13f58b3066cb81684c0a27d5003d6795a31d4f731d700af9c"
-    },
-    {
-      "name": "remotion-code-motion-explainer",
-      "path": "projects/org/remotion-code-motion-explainer-semantic",
-      "entry": "projects/org/remotion-code-motion-explainer-semantic/SKILL.md",
-      "description": "Create polished, code-driven Remotion motion explainers from scripts, narration, subtitles, product specifications, reference videos, UI recordings, diagrams, or abstract concepts. Use for product launches, AI demonstrations, UI interactions, algorithms, scientific principles, electrical systems, data flows, architecture, charts, equations, and concepts best expressed with React, SVG, Canvas, WebGL, or Three.js. Prioritize continuous spatial logic, visible cause and effect, precise interaction states, editable parameters, deterministic rendering, and evidence-backed visual QA.",
-      "sha256": "515f93055074d3c40a6e9208169d7544d234b39433d3bb37fb1e826706cd822e"
-    },
-    {
-      "name": "cyxj-remotion-evolve",
-      "path": "projects/org/remotion-starter/.claude/skills/cyxj-remotion-evolve",
-      "entry": "projects/org/remotion-starter/.claude/skills/cyxj-remotion-evolve/SKILL.md",
-      "description": "Remotion 文档进化引擎。把一次制作 / 对话里学到的东西(纠正、新决策、新手法、被推翻的旧规则、过时描述)路由到正确的真源文件并回写,保持路由链单一真源、指针不断、不重复。用户说\"进化 / 更新文档 / 把这次学到的写进规则 / 回写规则 / 文档该改了\"时使用。这不是复盘 QA,是让规则越长越准、视频越做越好的活文档机制。",
-      "sha256": "eb7f88340025625a97abb892d59e6e5d3f64c163e77a867d8bf9cdb3af7fffc1"
-    },
-    {
-      "name": "cyxj-remotion-overlay",
-      "path": "projects/org/remotion-starter/.claude/skills/cyxj-remotion-overlay",
-      "entry": "projects/org/remotion-starter/.claude/skills/cyxj-remotion-overlay/SKILL.md",
-      "description": "Remotion 出片的私有规则叠加层。用户用 Remotion、React 视频、口播叠加图形、Sequence、spring、interpolate 做视频时使用。必须叠加官方 Remotion skill,不替代官方 skill。",
-      "sha256": "52d17b1a2f101635ae3d83410582ffe957b746668502e3a7b5ec080070b1af81"
-    },
-    {
-      "name": "cyxj-remotion-produce",
-      "path": "projects/org/remotion-starter/.claude/skills/cyxj-remotion-produce",
-      "entry": "projects/org/remotion-starter/.claude/skills/cyxj-remotion-produce/SKILL.md",
-      "description": "Remotion 出片流程编排器。从「要做一条视频」到「成片交付」的 8 阶段顺序:判型→起手→初始化三查→装配→字幕→QA 闸门→渲染交接→收工。用户说\"做一条新视频 / 开一条新片 / 开新片 / 出片 / 渲染 / 渲全片\"时使用。只管流程顺序与判断点,每步规则真源另有其主;叠加官方 Remotion skill 与 cyxj-remotion-overlay(管一段画面怎么做),不替代任何一个。",
-      "sha256": "64a2ed2430c1e709678e1498e0c4238c346dd7be358549eb37ff8c8811d30133"
-    },
-    {
-      "name": "remotion-3d-ticker",
-      "path": "remotion-3d-ticker",
-      "entry": "remotion-3d-ticker/SKILL.md",
-      "description": "Creates infinite 3D vertical scrolling ticker animations in Remotion. Use when you need to build a parallax gallery, infinite image scroll, multi-column continuous vertical scrolling effect, or a 3D photo wall (3D照片滚动墙 / 3D相册瀑布流).",
-      "sha256": "7db04e633a88bb15d3cad5ec42f3fe9ac50304962832be670f275997a07c7168"
-    },
-    {
-      "name": "remotion-candlestick",
-      "path": "remotion-candlestick",
-      "entry": "remotion-candlestick/SKILL.md",
-      "description": "在 Remotion 项目中创建带动画的金融 K 线图（蜡烛图）。涵盖数据获取（Yahoo Finance）、 插件架构（config / timeline / Scene / plugin）、Canvas 逐帧绘制、深色交易终端风格、 以及 Remotion Studio 预览和渲染输出。触发词：K线图、蜡烛图、candlestick、OHLC、 股票动画、金融图表视频、Remotion 图表。",
-      "sha256": "b86f661833200e10973b9c2694dd3862af4b8ae4d44f7872040f1f7dab0d8639"
-    },
-    {
-      "name": "remotion-vinyl-player",
-      "path": "remotion-vinyl-player",
-      "entry": "remotion-vinyl-player/SKILL.md",
-      "description": "Creates an elegant, realistic Vinyl Record Player animation component for Remotion. Use when needing a music player UI, album showcase, or audio-visualizer interface in a video. (Keywords: 黑胶唱片, 音乐播放器, 唱片机, 专辑展示, 音频可视化)",
-      "sha256": "ada2f8a95e1ac3b354140331b122d74d0b1a41fd8d17603938c01706bf285457"
-    },
-    {
-      "name": "ruler-progress-render",
-      "path": "ruler-progress-render",
-      "entry": "ruler-progress-render/SKILL.md",
-      "description": "Clone or update https://github.com/sxhzju/ruler-progress-animator and render a ruler progress video with default parameters. Use when users ask for requests like \"绘制个尺子进度条\", \"做个尺子进度动画\", \"渲染 ruler progress\", or ask to export the default demo video from this project.",
-      "sha256": "7ad872d3c71177cf3b6f5cf474eaf712bdadbcf2e6457a813277d550d5251461"
-    },
     {
       "name": "vibe-motion",
       "path": ".",
       "entry": "SKILL.md",
-      "description": "Complete Vibe Motion collection for code-driven video, Remotion, Three.js, motion effects, sound, and production QA. Use when making or locating animations, promos, explainers, or rendered effects.",
-      "sha256": "60a06b863eb386016e5cda3c31707edb7a88c9f8cc9eb1148ecca30dec07cb5a"
+      "kind": "registered-router",
+      "description": "One entry to the complete Vibe Motion tree for code-driven video, Remotion, Three.js, motion effects, sound, and production QA. Use when making or locating animations, promos, explainers, or rendered effects.",
+      "sha256": "ff3dfc8ac14beb256c9441630fdd2a05f842cd9938e5ca7f88dade8224ec35c5"
+    }
+  ],
+  "guides": [
+    {
+      "name": "explainer-default",
+      "path": "branches/local/explainer-default",
+      "entry": "branches/local/explainer-default/GUIDE.md",
+      "group": "local",
+      "kind": "branch-guide",
+      "description": "Make a clean 45–90 second product demo video for any software product, rendered from code to MP4 with music. Airy light canvas, short centred lines the camera pushes into, the product's own UI rebuilt and shown up close as it is used (typing, results, tables, clicks), integrations, and a logo close. Use when someone wants a product demo, launch video, feature walkthrough or \"how it works\" video for an app, SaaS or tool.",
+      "sha256": "b1817e937c7af116469e78d1c70691134c2170a8a5ea41032d0a21d09aa14f3b"
+    },
+    {
+      "name": "explainer-engaging",
+      "path": "branches/local/explainer-engaging",
+      "entry": "branches/local/explainer-engaging/GUIDE.md",
+      "group": "local",
+      "kind": "branch-guide",
+      "description": "Make a 10–30 second continuous-shot explainer for any product, rendered from code to MP4 with sound. One hero element (a ball, a cursor, a file, a message) travels through the product's workflow laid out as stations on one big canvas; the camera follows it, each station reacts as it passes, then the camera pulls out to reveal the whole journey. Use when someone wants an engaging, story-driven, one-take explainer or a loopable product animation.",
+      "sha256": "74684692f977ed3570fd447e2a6d31c959c3a1653e74b54f4544dd47345396bd"
+    },
+    {
+      "name": "explainer-high-energy",
+      "path": "branches/local/explainer-high-energy",
+      "entry": "branches/local/explainer-high-energy/GUIDE.md",
+      "group": "local",
+      "kind": "branch-guide",
+      "description": "Make a 12–20 second high-energy motion-graphics promo for any product, rendered from code to MP4 with synthesised music. Fast beat-locked scene changes, kinetic typography, a shape that carries across every transition, a HUD frame. Use when someone wants a hype reel, teaser, launch sting or showreel-style promo for a product, app or brand.",
+      "sha256": "9fc698c79c37fefe48b0ebb821593fe7882f2eee119ea8ea913d159805a83d70"
+    },
+    {
+      "name": "gsap",
+      "path": "branches/local/gsap",
+      "entry": "branches/local/gsap/GUIDE.md",
+      "group": "local",
+      "kind": "branch-guide",
+      "description": "GSAP animation reference for HyperFrames. Covers gsap.to(), from(), fromTo(), easing, stagger, defaults, timelines (gsap.timeline(), position parameter, labels, nesting, playback), and performance (transforms, will-change, quickTo). Use when writing GSAP animations in HyperFrames compositions.",
+      "sha256": "533dcd221c6145a5472d89de9161f24e24de5f042539c6e7cf41cfb0bdfadbfc"
+    },
+    {
+      "name": "hyperframes",
+      "path": "branches/local/hyperframes",
+      "entry": "branches/local/hyperframes/GUIDE.md",
+      "group": "local",
+      "kind": "branch-guide",
+      "description": "Create video compositions, animations, title cards, overlays, captions, voiceovers, audio-reactive visuals, and scene transitions in HyperFrames HTML. Use when asked to build any HTML-based video content, add captions or subtitles synced to audio, generate text-to-speech narration, create audio-reactive animation (beat sync, glow, pulse driven by music), add animated text highlighting (marker sweeps, hand-drawn circles, burst lines, scribble, sketchout), or add transitions between scenes (crossfades, wipes, reveals, shader transitions). Covers composition authoring, timing, media, and the full video production workflow. For dev-loop CLI commands (init, lint, inspect, preview, render) see the hyperframes-cli skill; for asset preprocessing commands (tts, transcribe, remove-background) see the hyperframes-media skill.",
+      "sha256": "f8faaf2b35356408acbf29cf9cf6bcb7fe8c04d6de2149134dad5f5637edfc32"
+    },
+    {
+      "name": "hyperframes-cli",
+      "path": "branches/local/hyperframes-cli",
+      "entry": "branches/local/hyperframes-cli/GUIDE.md",
+      "group": "local",
+      "kind": "branch-guide",
+      "description": "HyperFrames CLI dev loop — `npx hyperframes` for scaffolding (init), validation (lint, inspect), preview, render, and environment troubleshooting (doctor, browser, info, upgrade). Use when running any of these commands or troubleshooting the HyperFrames build/render environment. For asset preprocessing commands (`tts`, `transcribe`, `remove-background`), invoke the `hyperframes-media` skill instead.",
+      "sha256": "c700af7cd88d8e2f0655a5831d99cc588c9a8774fe57f9ae381326522c855f1e"
+    },
+    {
+      "name": "hyperframes-media",
+      "path": "branches/local/hyperframes-media",
+      "entry": "branches/local/hyperframes-media/GUIDE.md",
+      "group": "local",
+      "kind": "branch-guide",
+      "description": "Asset preprocessing for HyperFrames compositions — text-to-speech narration (Kokoro), audio/video transcription (Whisper), and background removal for transparent overlays (u2net). Use when generating voiceover from text, transcribing speech for captions, removing the background from a video or image to use as a transparent overlay, choosing a TTS voice or whisper model, or chaining these (TTS → transcribe → captions). Each command downloads its own model on first run.",
+      "sha256": "a2feab76a2138024c491e6af5abd268e017e73fbc2e75b92f0e07c048417a052"
+    },
+    {
+      "name": "mobius-promo-taste",
+      "path": "branches/local/mobius-promo-taste",
+      "entry": "branches/local/mobius-promo-taste/GUIDE.md",
+      "group": "local",
+      "kind": "branch-guide",
+      "description": "用户在 Mobius Agent / 大肥鱼宣传视频、App 截图与产品展示上的既定审美和验收偏好。制作或修改宣传片、小红书视频、功能演示、截图排版、动效、字幕、配音字幕或 GitHub 展示图时使用。Do not use for unrelated Android architecture or generic backend work.",
+      "sha256": "21c8a06d86e55d885af8654e8432794224ad8149a4f4b76cd9544dfc62a43af5"
+    },
+    {
+      "name": "motion-broll",
+      "path": "branches/local/motion-broll",
+      "entry": "branches/local/motion-broll/GUIDE.md",
+      "group": "local",
+      "kind": "branch-guide",
+      "description": "Turn a talking-head video and its transcript into motion-graphic B-roll timed to the speaker's words, in a continuous one-shape style (one element that morphs and never cuts, driven by a cursor, spring motion). Use when someone gives a video (and ideally a transcript) and asks for motion graphics, B-roll, animated cutaways or overlays.",
+      "sha256": "d97188b26558178fe8f209e64bcb52d698275746134dd90d4c0dde7380d3c3ef"
+    },
+    {
+      "name": "object-separation",
+      "path": "branches/local/object-separation",
+      "entry": "branches/local/object-separation/GUIDE.md",
+      "group": "local",
+      "kind": "branch-guide",
+      "description": "Separate a person, product or hand from the background in a video, on the user's own computer with SAM 2. Scans the machine first to pick the right model size, then outputs the same video with the separated subject highlighted in green, plus frame-by-frame masks. Use when someone wants to separate, isolate, cut out or rotoscope something in a video.",
+      "sha256": "268833519eeb1d941a72008c8c6077d801e2bc265e92bf7b15013d1a1fa59135"
+    },
+    {
+      "name": "remotion-best-practices",
+      "path": "branches/local/remotion-best-practices",
+      "entry": "branches/local/remotion-best-practices/GUIDE.md",
+      "group": "local",
+      "kind": "branch-guide",
+      "description": "Best practices for Remotion - Video creation in React",
+      "sha256": "b939e766786704090a5465a678b6791b75b9cb445213b3ebaa768c6dcec2219e"
+    },
+    {
+      "name": "sound-effects",
+      "path": "branches/local/sound-effects",
+      "entry": "branches/local/sound-effects/GUIDE.md",
+      "group": "local",
+      "kind": "branch-guide",
+      "description": "Add a measured sound pass to a motion-graphics video made with Claude Code (HyperFrames, Remotion, GSAP, Claude Motion or the motion-broll skill). Builds a cue list, checks the music's beat grid against the kick drums, lands cuts on the beat, places one real sound effect per cue from a bundled CC0 library, mixes to -16 LUFS with true peaks below -4 dBFS measured on the exported MP4, and proves it with frames, waveforms and 5 timestamps for a human to check. Use when someone wants sound effects, sound design or music added to a motion-graphics video, or says their AI video sounds like cheap beeps.",
+      "sha256": "500ae6fd878018bfa5b3c27b9732c21782f246b411893f5fd4af42a606062244"
+    },
+    {
+      "name": "video-production",
+      "path": "branches/local/video-production",
+      "entry": "branches/local/video-production/GUIDE.md",
+      "group": "local",
+      "kind": "branch-guide",
+      "description": "Abstract workflow layer for producing code-rendered promo / explainer / product videos end to end — brief triage, asset capture, deterministic HTML timeline authoring, motion and camera craft, sound pass, render, encode, measurement and delivery. Use when the user asks to make, revise, render or fix a video, promo, app trailer, product demo, explainer or social video (小红书/抖音/视频号). Encodes the house taste: native-screen-first sourcing, seamless camera continuity, one-line-at-a-time typography in safe zones, no overlap with the subject, and measured audio. Delegates concrete motion styling to brand-launch-video-star / vibe-motion / disney-animation-rule-skill, graphic effects to pixel2motion & the vibe-motion renderers, and the audio pass to sound + sound-effects.",
+      "sha256": "ccb9a0f803ced1f535cf6a809be8fdc823dfef3620ad6c61526a3a90d4307fda"
+    },
+    {
+      "name": "3d-chladni-render",
+      "path": "branches/official/3d-chladni-render",
+      "entry": "branches/official/3d-chladni-render/GUIDE.md",
+      "group": "official",
+      "kind": "branch-guide",
+      "description": "Clone or update https://github.com/nolangz/3D-Chladni and export deterministic 3D Chladni particle motion as MP4 or transparent ProRes MOV. Use when users ask for 3D 克拉尼, 克拉尼粒子动画, Chladni motion, sound-reactive sand or cosmic-web visuals, audio-to-motion, music visualizer video, or rendering Dynamic Sand, Modal Sand, Cosmic Web, or Dynamic Cosmic.",
+      "sha256": "0132e43c92cf64238e1791dd1ba13133686a75fa66b3a0fcde3ad65d5ab742ed"
+    },
+    {
+      "name": "brand-launch-video-star",
+      "path": "branches/official/brand-launch-video-star",
+      "entry": "branches/official/brand-launch-video-star/GUIDE.md",
+      "group": "official",
+      "kind": "branch-guide",
+      "description": "Create fast, high-impact 15-30 second brand and product marketing videos from an official company website, verified brand sources, or user-uploaded product imagery. Use for launch films, website motion videos, AI/SaaS demos, product promos, and Vibe Motion/Remotion productions that require exact logos, authentic imagery, English-first copy, product-feature storytelling, strong visual impact, smooth transitions, and deterministic frame-based animation.",
+      "sha256": "fd74bb9a26cc1bf45144df5ad58697c669730933b151c9a1add6cbaf0c4503f1"
+    },
+    {
+      "name": "claude-typer",
+      "path": "branches/official/claude-typer",
+      "entry": "branches/official/claude-typer/GUIDE.md",
+      "group": "official",
+      "kind": "branch-guide",
+      "description": "Render a Claude-style prompt typing animation video by calling Remotion CLI against the remote site https://www.laosunwendao.com. Use when the user asks for \"做一个 claude 的提示词打字机动画\", \"做 Claude 打字动画\", \"创建提示词动画\", or similar requests that convert a text prompt into a typing-animation video.",
+      "sha256": "3e09e35977963795f81b1570d60a93a985bbdb748ac295ae9daeaa435d469b10"
+    },
+    {
+      "name": "colorize",
+      "path": "branches/official/colorize",
+      "entry": "branches/official/colorize/GUIDE.md",
+      "group": "official",
+      "kind": "branch-guide",
+      "description": "Turn photos, videos, and Live Photos into a black-and-white to color reveal clip (单彩渐变 + 动感模糊 + 丁达尔旋焦). The frame starts monochrome and spun, color sweeps in from the left under a horizontal motion blur, and the spin settles from the center outward into a softly glowing full-color frame. Use when users ask for 上色效果, 黑白变彩色, 丁达尔旋焦, 旋焦上色, 剪映上色特效, color reveal, colorize transition, or want this effect on images, iPhone Live Photos (HEIC/JPG + MOV), Android motion photos, or video clips. Outputs H.264 MP4.",
+      "sha256": "470a8742511c1c20dce8c7a0c5bb235a5ea5080fa83fc1335662e85917aa9e2d"
+    },
+    {
+      "name": "disney-animation-rule-skill",
+      "path": "branches/official/disney-animation-rule-skill",
+      "entry": "branches/official/disney-animation-rule-skill/GUIDE.md",
+      "group": "official",
+      "kind": "branch-guide",
+      "description": "Apply Disney's 12 principles as practical design and engineering rules for procedural animation. Use when creating, improving, reviewing, or debugging code-driven motion in web, SVG, canvas, React, Remotion, game, UI, character, camera, or 3D scenes; especially when motion feels stiff, weightless, mechanical, unclear, or physically correct but visually weak.",
+      "sha256": "582b27474c23f28c3ee8370d66e085a5c10108092601462277704a59634891d1"
+    },
+    {
+      "name": "fisheye-motion",
+      "path": "branches/official/fisheye-motion",
+      "entry": "branches/official/fisheye-motion/GUIDE.md",
+      "group": "official",
+      "kind": "branch-guide",
+      "description": ">",
+      "sha256": "587fe8292c43f77079f1e30a9f32e34f09e1438e019947e2437c0e3345da80da"
+    },
+    {
+      "name": "light-spotlight-render",
+      "path": "branches/official/light-spotlight-render",
+      "entry": "branches/official/light-spotlight-render/GUIDE.md",
+      "group": "official",
+      "kind": "branch-guide",
+      "description": "Generate a swinging spotlight text-reveal HTML animation with configurable text, swing angle, lamp scale, glow, and colors. Use when users ask for 聚光灯扫字动画, spotlight text reveal, light logo reveal, 发光文字揭示动画, or want a reusable HTML animation instead of a static image.",
+      "sha256": "86019c207f489e02ee569c17cde678c19781e245064ba2ac1e377b25cff21b1d"
+    },
+    {
+      "name": "perspective-illusion",
+      "path": "branches/official/perspective-illusion",
+      "entry": "branches/official/perspective-illusion/GUIDE.md",
+      "group": "official",
+      "kind": "branch-guide",
+      "description": "Make a looping illustrated 3D video in the Japanese perspective-illusion style (e.g. @garments__) of any place, such as a street, crossing, station, shop aisle, room, park or rooftop. A clean line-art scene squashed flat by a telephoto lens opens into deep perspective with dolly zooms, swings round to corner views that first read flat and then turn 3D, and objects quietly swap depth while the view is flat. Use when asked for a perspective or optical-illusion video, a \"dolly zoom\" or \"flat to 3D\" loop, an isometric-looking illustrated scene that turns out to be 3D, or to recreate one of these clips.",
+      "sha256": "6ff5cd6440653dc349743ab0ed853d5c0bd99c991d75efe988b11bed4f832ea1"
+    },
+    {
+      "name": "pixel2motion",
+      "path": "branches/official/pixel2motion",
+      "entry": "branches/official/pixel2motion/GUIDE.md",
+      "group": "official",
+      "kind": "branch-guide",
+      "description": "Turn a raster logo (PNG/JPG/WebP/screenshot) into a clean minimal SVG with edge smoothness as the primary hard gate and IoU optimized as high as reasonably possible without a fixed global threshold, then into a choreographed logo animation delivered as standalone JS-rendered HTML, applying Disney's 12 animation principles. Use when asked to animate a logo, build a logo reveal / splash screen / brand intro, convert a logo image into animated SVG or HTML, add motion to a vectorized mark, or create loading/idle/hover motion for a brand mark. v2: also handles self-crossing draw-on choreography (split-fill, exact easing subdivision, tip glint), closed variable-width ribbon fitting, and quantitative motion QA (easing probe, ink-delta continuity sweep).",
+      "sha256": "df05ed98e917c697f4823b04971fa18ceff60acc751fb7913567908b6e78af63"
+    },
+    {
+      "name": "printed-curtain-render",
+      "path": "branches/official/printed-curtain-render",
+      "entry": "branches/official/printed-curtain-render/GUIDE.md",
+      "group": "official",
+      "kind": "branch-guide",
+      "description": "Generate a browser-based p5.js curtain simulation that weaves user-supplied PNG, JPEG, or WebP artwork and optional text into individually moving strands. Use when users ask for an interactive curtain or thread simulation, artwork woven into cloth or ropes, image-bearing fabric motion, 可交互线帘/幕布, 图片织入布料, printed curtain effects, or a customizable browser-based fabric reveal.",
+      "sha256": "5dd999bb058cd8d0c2e0fefe3de5eaf80f62c11780c9b0066a3a8de4f83cf323"
+    },
+    {
+      "name": "procedural-fish-render",
+      "path": "branches/official/procedural-fish-render",
+      "entry": "branches/official/procedural-fish-render/GUIDE.md",
+      "group": "official",
+      "kind": "branch-guide",
+      "description": "Clone or update https://github.com/vibe-motion/procedural-fish and render procedural-fish animation to a video using the project's own render command. Use when the user asks to render 程序鱼/procedural fish, export a 程序鱼视频, or run procedural-fish Remotion rendering.",
+      "sha256": "2ddf14b48f91520c8d8b53dce65272c7e5c825c6689833e799c92a298e9a13c9"
+    },
+    {
+      "name": "remotion-3d-ticker",
+      "path": "branches/official/remotion-3d-ticker",
+      "entry": "branches/official/remotion-3d-ticker/GUIDE.md",
+      "group": "official",
+      "kind": "branch-guide",
+      "description": "Creates infinite 3D vertical scrolling ticker animations in Remotion. Use when you need to build a parallax gallery, infinite image scroll, multi-column continuous vertical scrolling effect, or a 3D photo wall (3D照片滚动墙 / 3D相册瀑布流).",
+      "sha256": "3493d67969990bb2069b420ad79a092771d778a339622349e3e13f1ea120f7de"
+    },
+    {
+      "name": "remotion-candlestick",
+      "path": "branches/official/remotion-candlestick",
+      "entry": "branches/official/remotion-candlestick/GUIDE.md",
+      "group": "official",
+      "kind": "branch-guide",
+      "description": ">",
+      "sha256": "b5ea43d376381db6bd70f017f5e6346f799e6ed6a1f2da5e9bc1a256879bd0c4"
+    },
+    {
+      "name": "remotion-vinyl-player",
+      "path": "branches/official/remotion-vinyl-player",
+      "entry": "branches/official/remotion-vinyl-player/GUIDE.md",
+      "group": "official",
+      "kind": "branch-guide",
+      "description": "Creates an elegant, realistic Vinyl Record Player animation component for Remotion. Use when needing a music player UI, album showcase, or audio-visualizer interface in a video. (Keywords: 黑胶唱片, 音乐播放器, 唱片机, 专辑展示, 音频可视化)",
+      "sha256": "cbb2f1f4ec786fb154c75cd4d401f0afcd760abd026fa7319d4e6ec6e0763b15"
+    },
+    {
+      "name": "ruler-progress-render",
+      "path": "branches/official/ruler-progress-render",
+      "entry": "branches/official/ruler-progress-render/GUIDE.md",
+      "group": "official",
+      "kind": "branch-guide",
+      "description": "Clone or update https://github.com/sxhzju/ruler-progress-animator and render a ruler progress video with default parameters. Use when users ask for requests like \"绘制个尺子进度条\", \"做个尺子进度动画\", \"渲染 ruler progress\", or ask to export the default demo video from this project.",
+      "sha256": "29051335e8debe4dff5192c2b26faefb9b663a556fbeb88444fddcd8232803a0"
     },
     {
       "name": "sound",
-      "path": "sound",
-      "entry": "sound/SKILL.md",
+      "path": "branches/official/sound",
+      "entry": "branches/official/sound/GUIDE.md",
+      "group": "official",
+      "kind": "branch-guide",
       "description": "Find and download sound effects from Freesound for videos, using download counts, ratings, descriptions, and licenses to select clips.",
-      "sha256": "6911caf0362e0fa4a222b629ec2595109ff5836b5038bb31e92e0cec90fa1055"
+      "sha256": "29fab6f648d5eafe1ad2063bbb888e5dd64d5e2589df2fc3b25c46c44afd5542"
     },
     {
       "name": "threejs-earth-render",
-      "path": "threejs-earth-render",
-      "entry": "threejs-earth-render/SKILL.md",
+      "path": "branches/official/threejs-earth-render",
+      "entry": "branches/official/threejs-earth-render/GUIDE.md",
+      "group": "official",
+      "kind": "branch-guide",
       "description": "Clone or update https://github.com/vibe-motion/threejs-earth and render the Three.js Earth route animation with Puppeteer frame capture. Use when users ask for 三维地球航线动画, Three.js Earth, 地球飞线, globe route animation, or exporting an Earth GIF/MP4/PNG sequence.",
-      "sha256": "4adcb0819b90fe4727aeb22744160811ee47508ca098b8348b7b748904e1cdbb"
+      "sha256": "56c12711a01541b4d1f2786195c7601189518d6bb3bfc88aabeb86a155144b39"
     },
     {
       "name": "wechat-2d-render",
-      "path": "wechat-2d-render",
-      "entry": "wechat-2d-render/SKILL.md",
+      "path": "branches/official/wechat-2d-render",
+      "entry": "branches/official/wechat-2d-render/GUIDE.md",
+      "group": "official",
+      "kind": "branch-guide",
       "description": "Clone or update https://github.com/sxhzju/wechat-2d and render the default WeChat-style 2D chat motion video with Remotion. Use when users ask for 微信聊天动画, wechat 2d chat render, 微信视频消息动效, or exporting the default demo from the wechat-2d project.",
-      "sha256": "7f398d8ecec8cf303d4388a9812c9a9522327e8d6d3925226a24ef278b3f006d"
+      "sha256": "1ac010623ff4022cbbcb41701f6b9ba0de6c90025b0a4a250c4d4383aa983083"
+    },
+    {
+      "name": "sound",
+      "path": "branches/sound",
+      "entry": "branches/sound/GUIDE.md",
+      "group": "sound",
+      "kind": "branch-guide",
+      "description": "Find and download sound effects from Freesound for videos, using download counts, ratings, descriptions, and licenses to select clips.",
+      "sha256": "644ecc612476051b403ad77d5e086df5d15d44e999a3618b9de78dd570dd3f83"
+    },
+    {
+      "name": "general-video",
+      "path": "projects/org/auto-motion/exampleFolder/.claude/skills/general-video",
+      "entry": "projects/org/auto-motion/exampleFolder/.claude/skills/general-video/GUIDE.md",
+      "group": "projects",
+      "kind": "project-guide",
+      "description": "The fallback workflow for authoring custom HyperFrames video compositions at any length or format — longer or multi-scene pieces, brand / sizzle reels, montages, title cards, static loops, and freeform compositions. Input- and length-agnostic. If a specialized workflow clearly fits the input — a marketed product, a website, a topic explainer, a GitHub PR, existing footage, a short motion graphic, or a Remotion port — prefer it (see /hyperframes); use this only as the general fallback when none fit.\\n",
+      "sha256": "f7a3de019b0cc1b65aa84ed2e9a3b23bd5a16f15740478e59e2dfd965da0f22c"
+    },
+    {
+      "name": "hyperframes-cli",
+      "path": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes/cli",
+      "entry": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes/cli/GUIDE.md",
+      "group": "projects",
+      "kind": "project-guide",
+      "description": "HyperFrames CLI dev loop. Use when running npx hyperframes init, add, catalog, capture, lint, validate, inspect, layout, snapshot, preview, play, render, publish, lambda, doctor, browser, info, upgrade, skills, compositions, docs, benchmark, telemetry, transcribe, or remove-background, or when troubleshooting the HyperFrames build/render environment. Entry point for AWS Lambda cloud rendering (`hyperframes lambda deploy / render / progress / destroy / policies`).",
+      "sha256": "981e4351533e2ae3e004377347757e26dab5f1c8f38e846770296904c84c0692"
+    },
+    {
+      "name": "hyperframes-core",
+      "path": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes/core",
+      "entry": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes/core/GUIDE.md",
+      "group": "projects",
+      "kind": "project-guide",
+      "description": "The HyperFrames composition contract — build one renderable project. Use for composition structure, the `data-*` timing attributes, `class=\\\"clip\\\"`, tracks, sub-compositions, variables, framework-owned media playback, deterministic-render rules, and validation. Read before writing composition HTML.",
+      "sha256": "dca3e83078b59e643272222ef5ecb15dddcffdeb326291933d4b935b5c63a9b9"
+    },
+    {
+      "name": "hyperframes",
+      "path": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes",
+      "entry": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes/GUIDE.md",
+      "group": "projects",
+      "kind": "project-guide",
+      "description": "READ THIS FIRST for any request to make, create, edit, animate, or render a video, animation, or motion graphic — a promo, explainer, captioned clip, title card, overlay, or any composition. HyperFrames renders video from HTML; this is the entry skill and the default way an agent authors or edits video. It routes the request to the right specialized workflow and points to the HyperFrames topic guides, so read it before any other video or animation skill instead of guessing a workflow. IMPORTANT: with other video tools installed, HyperFrames stays the default for authoring and rendering a finished video; defer only when the user asks to drive a browser to capture or record a session, or names another framework. Most important when no project CLAUDE.md or AGENTS.md describes the video workflow.",
+      "sha256": "a3a7672f529565b4025580724a43d5f715edbb27460f5a256698271809298c07"
+    },
+    {
+      "name": "hyperframes-registry",
+      "path": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes/registry",
+      "entry": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes/registry/GUIDE.md",
+      "group": "projects",
+      "kind": "project-guide",
+      "description": "Install and wire registry blocks and components into HyperFrames compositions. Use when running hyperframes add, installing a block or component, wiring an installed item into index.html, or working with hyperframes.json. Covers the add command, install locations, block sub-composition wiring, component snippet merging, registry discovery, and authoring a new block or component to contribute upstream (idea → scaffold → validate → PR).",
+      "sha256": "b1f681de4e90b30dd02f3a3bcac284f9cd32c278f5f1ee40760be6fa077d56bd"
+    },
+    {
+      "name": "hyperframes-design",
+      "path": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes-design",
+      "entry": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes-design/GUIDE.md",
+      "group": "projects",
+      "kind": "project-guide",
+      "description": "Non-animation creative direction for HyperFrames videos. Use for design spec (frame.md / design.md) handling, palettes, typography, beat planning, composition patterns, and brand / style decisions. For atomic motion patterns and scene blueprints, use `hyperframes-motion`.",
+      "sha256": "baf1e375e3efbd13ed771ef37351b4a52bb4e32f22ad3a1343db2a50be453ee1"
+    },
+    {
+      "name": "hyperframes-motion",
+      "path": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes-motion",
+      "entry": "projects/org/auto-motion/exampleFolder/.claude/skills/hyperframes-motion/GUIDE.md",
+      "group": "projects",
+      "kind": "project-guide",
+      "description": "All animation knowledge for HyperFrames — atomic motion rules, multi-phase scene blueprints, scene transitions, broader motion-design techniques, AND the seven runtime adapters (GSAP default, plus Lottie, Three.js, Anime.js, CSS keyframes, Web Animations API, TypeGPU). Use for any motion or animation task: pick 2-4 rules and compose, or load a blueprint, or look up runtime-specific API (e.g. GSAP eases / Lottie player / Three.js mixer). HyperFrames-native: single paused timeline, seek-safe, deterministic.",
+      "sha256": "ce29b0df8bddb4067ed4fe53310758794aa4b0cb98140c35484f2ae282a99aad"
+    },
+    {
+      "name": "image-gen",
+      "path": "projects/org/auto-motion/exampleFolder/.claude/skills/image-gen",
+      "entry": "projects/org/auto-motion/exampleFolder/.claude/skills/image-gen/GUIDE.md",
+      "group": "projects",
+      "kind": "project-guide",
+      "description": "Generate a single image from a text prompt using the MiniMax image generation API. Use when the user asks to create, generate, or render an image from a prompt and explicit width/height.",
+      "sha256": "1c9ca1e1cfde899c25dd9f2e71cead0671520407b23ab5d0d40755fe6a0862fb"
+    },
+    {
+      "name": "motion-graphics",
+      "path": "projects/org/auto-motion/exampleFolder/.claude/skills/motion-graphics",
+      "entry": "projects/org/auto-motion/exampleFolder/.claude/skills/motion-graphics/GUIDE.md",
+      "group": "projects",
+      "kind": "project-guide",
+      "description": "Use when the user wants a short, design-led motion graphic where motion is the message: kinetic typography, stat or number count-up, chart/data-viz hit, logo sting, brand lockup, lower-third, callout, social overlay, animated headline/tweet/news item, motion poster, or quick captured-page highlight. Usually under 10s and up to ~30s, with no live-action subject. Can render to MP4 or transparent overlay. Not for longer, multi-scene, or brand-reel pieces (use general-video), topic explainers (faceless-explainer), PR videos (pr-to-video), or captions on existing footage (embedded-captions). When unsure whether it's a quick motion-first piece or a longer treatment, see /hyperframes.\\n",
+      "sha256": "6bcfcc1db07b48ffbfa147883aeaa34557509ee1d70ec190f7f85e285b9e7a17"
+    },
+    {
+      "name": "source",
+      "path": "projects/org/auto-motion/exampleFolder/.claude/skills/motion-graphics/phases/source",
+      "entry": "projects/org/auto-motion/exampleFolder/.claude/skills/motion-graphics/phases/source/GUIDE.md",
+      "group": "projects",
+      "kind": "project-guide",
+      "description": "",
+      "sha256": "6077a07c89916a067e7e5d097468d157b0837958e67ad08688a4cc60d4e0c1b5"
+    },
+    {
+      "name": "colorize",
+      "path": "projects/org/colorize",
+      "entry": "projects/org/colorize/GUIDE.md",
+      "group": "projects",
+      "kind": "project-guide",
+      "description": "Turn photos, videos, and Live Photos into a black-and-white to color reveal clip (单彩渐变 + 动感模糊 + 丁达尔旋焦). The frame starts monochrome and spun, color sweeps in from the left under a horizontal motion blur, and the spin settles from the center outward into a softly glowing full-color frame. Use when users ask for 上色效果, 黑白变彩色, 丁达尔旋焦, 旋焦上色, 剪映上色特效, color reveal, colorize transition, or want this effect on images, iPhone Live Photos (HEIC/JPG + MOV), Android motion photos, or video clips. Outputs H.264 MP4.",
+      "sha256": "ea467ae30d8a24a6e97c1d52a623d7a0e6ba5c7679f82c171627a9de2a460b62"
+    },
+    {
+      "name": "remotion-code-motion-explainer",
+      "path": "projects/org/remotion-code-motion-explainer",
+      "entry": "projects/org/remotion-code-motion-explainer/GUIDE.md",
+      "group": "projects",
+      "kind": "project-guide",
+      "description": "Create polished, code-driven Remotion motion explainers from scripts, narration, subtitles, product specifications, reference videos, UI recordings, diagrams, or abstract concepts. Use for product launches, AI demonstrations, UI interactions, algorithms, scientific principles, electrical systems, data flows, architecture, charts, equations, and concepts best expressed with React, SVG, Canvas, WebGL, or Three.js. Prioritize continuous spatial logic, visible cause and effect, precise interaction states, editable parameters, deterministic rendering, and evidence-backed visual QA.",
+      "sha256": "894803dfada88537fddccf8eb2bb4fa13cb158bd6920ae9a81ab699a87c2c343"
+    },
+    {
+      "name": "remotion-code-motion-explainer",
+      "path": "projects/org/remotion-code-motion-explainer-semantic",
+      "entry": "projects/org/remotion-code-motion-explainer-semantic/GUIDE.md",
+      "group": "projects",
+      "kind": "project-guide",
+      "description": "Create polished, code-driven Remotion motion explainers from scripts, narration, subtitles, product specifications, reference videos, UI recordings, diagrams, or abstract concepts. Use for product launches, AI demonstrations, UI interactions, algorithms, scientific principles, electrical systems, data flows, architecture, charts, equations, and concepts best expressed with React, SVG, Canvas, WebGL, or Three.js. Prioritize continuous spatial logic, visible cause and effect, precise interaction states, editable parameters, deterministic rendering, and evidence-backed visual QA.",
+      "sha256": "0112a7ad93f8352740347e366ef27530eba7b07ccb052bf0c31e8b7740dd35a1"
+    },
+    {
+      "name": "cyxj-remotion-evolve",
+      "path": "projects/org/remotion-starter/.claude/skills/cyxj-remotion-evolve",
+      "entry": "projects/org/remotion-starter/.claude/skills/cyxj-remotion-evolve/GUIDE.md",
+      "group": "projects",
+      "kind": "project-guide",
+      "description": "Remotion 文档进化引擎。把一次制作 / 对话里学到的东西(纠正、新决策、新手法、被推翻的旧规则、过时描述)路由到正确的真源文件并回写,保持路由链单一真源、指针不断、不重复。用户说\"进化 / 更新文档 / 把这次学到的写进规则 / 回写规则 / 文档该改了\"时使用。这不是复盘 QA,是让规则越长越准、视频越做越好的活文档机制。",
+      "sha256": "6be9b01a0b118091aa495e2699df3a45cfc9ef2200eb639d76f70850677f3371"
+    },
+    {
+      "name": "cyxj-remotion-overlay",
+      "path": "projects/org/remotion-starter/.claude/skills/cyxj-remotion-overlay",
+      "entry": "projects/org/remotion-starter/.claude/skills/cyxj-remotion-overlay/GUIDE.md",
+      "group": "projects",
+      "kind": "project-guide",
+      "description": "Remotion 出片的私有规则叠加层。用户用 Remotion、React 视频、口播叠加图形、Sequence、spring、interpolate 做视频时使用。必须叠加官方 Remotion skill,不替代官方 skill。",
+      "sha256": "b2f185fb6e07acf59cef7a5085457e91f9898ac8d49cdc616b6b915b28c5d703"
+    },
+    {
+      "name": "cyxj-remotion-produce",
+      "path": "projects/org/remotion-starter/.claude/skills/cyxj-remotion-produce",
+      "entry": "projects/org/remotion-starter/.claude/skills/cyxj-remotion-produce/GUIDE.md",
+      "group": "projects",
+      "kind": "project-guide",
+      "description": "Remotion 出片流程编排器。从「要做一条视频」到「成片交付」的 8 阶段顺序:判型→起手→初始化三查→装配→字幕→QA 闸门→渲染交接→收工。用户说\"做一条新视频 / 开一条新片 / 开新片 / 出片 / 渲染 / 渲全片\"时使用。只管流程顺序与判断点,每步规则真源另有其主;叠加官方 Remotion skill 与 cyxj-remotion-overlay(管一段画面怎么做),不替代任何一个。",
+      "sha256": "9663120ab0c130e12080695dfdd8e18633b62e922f08a281953d7cad0ccbf330"
     }
   ]
 }
