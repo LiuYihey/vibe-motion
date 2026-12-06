@@ -79,6 +79,7 @@ python3 "$skill_dir/scripts/render_3d_chladni.py" \
 ## Behavior
 
 - Accept either a parent workspace or an existing 3D Chladni checkout through `--workspace`.
+- To use the bundled snapshot, copy `projects/renderers/3d-chladni` into the workspace and pass that copied project directory as `--workspace`. A directory without `.git` is used directly without fetching.
 - Clone `https://github.com/nolangz/3D-Chladni.git` into `<workspace>/3D-Chladni` when absent.
 - Fetch and fast-forward the selected branch when the checkout is clean.
 - Refuse to update a dirty checkout; use `--skip-update` to preserve intentional local edits.

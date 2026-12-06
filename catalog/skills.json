@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T09:52:44.816922+00:00",
+  "generatedAt": "2026-12-06T10:01:28.362302+00:00",
   "count": 48,
   "skills": [
     {
@@ -7,7 +7,7 @@
       "path": "3d-chladni-render",
       "entry": "3d-chladni-render/SKILL.md",
       "description": "Clone or update https://github.com/nolangz/3D-Chladni and export deterministic 3D Chladni particle motion as MP4 or transparent ProRes MOV. Use when users ask for 3D 克拉尼, 克拉尼粒子动画, Chladni motion, sound-reactive sand or cosmic-web visuals, audio-to-motion, music visualizer video, or rendering Dynamic Sand, Modal Sand, Cosmic Web, or Dynamic Cosmic.",
-      "sha256": "d85ea501856b8c345344797d6c6ac28af8bdfd6a0651151b64111fd79b7b1148"
+      "sha256": "4c8a58a851ba1e4db1aa5fc0e51e38580921cac71450add74dc59b275cc15aad"
     },
     {
       "name": "brand-launch-video-star",
@@ -175,7 +175,7 @@
       "path": "procedural-fish-render",
       "entry": "procedural-fish-render/SKILL.md",
       "description": "Clone or update https://github.com/vibe-motion/procedural-fish and render procedural-fish animation to a video using the project's own render command. Use when the user asks to render 程序鱼/procedural fish, export a 程序鱼视频, or run procedural-fish Remotion rendering.",
-      "sha256": "d26949ade4cf6b0f651a166dfa7afd2755285a0a82a8341438636d57add5acc7"
+      "sha256": "764865d3f8b22649f3f5d9c43f064dbc80e231ff537d180f625a52941e0b6e3c"
     },
     {
       "name": "general-video",
@@ -329,7 +329,7 @@
       "path": "threejs-earth-render",
       "entry": "threejs-earth-render/SKILL.md",
       "description": "Clone or update https://github.com/vibe-motion/threejs-earth and render the Three.js Earth route animation with Puppeteer frame capture. Use when users ask for 三维地球航线动画, Three.js Earth, 地球飞线, globe route animation, or exporting an Earth GIF/MP4/PNG sequence.",
-      "sha256": "d1199b79221258ac6dc0110c6616a16f247081d3aaba5c9954bb7c009dd59224"
+      "sha256": "4adcb0819b90fe4727aeb22744160811ee47508ca098b8348b7b748904e1cdbb"
     },
     {
       "name": "wechat-2d-render",

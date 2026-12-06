@@ -55,6 +55,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--repo-url", default=DEFAULT_REPO_URL, help="Git repository URL")
     parser.add_argument("--branch", default=DEFAULT_BRANCH, help="Git branch to pull")
     parser.add_argument("--repo-dir", default=DEFAULT_REPO_DIR, help="Local directory name for checkout")
+    parser.add_argument("--project-path", default="", help="Existing copied project directory; skip clone/update")
     parser.add_argument("--output", default=DEFAULT_OUTPUT, help="REMOTION_OUTPUT relative to repo root")
     parser.add_argument(
         "--props-file",
@@ -72,12 +73,18 @@ def main() -> int:
     args = parse_args()
     workspace = Path(args.workspace).expanduser().resolve()
 
-    repo_path = ensure_repo(
-        repo_url=args.repo_url,
-        branch=args.branch,
-        workspace=workspace,
-        repo_dir=args.repo_dir,
-    )
+    if args.project_path:
+        repo_path = Path(args.project_path).expanduser().resolve()
+        if not (repo_path / "package.json").is_file():
+            raise RuntimeError(f"--project-path does not contain package.json: {repo_path}")
+        print(f"[Skill] Using local project without update: {repo_path}", flush=True)
+    else:
+        repo_path = ensure_repo(
+            repo_url=args.repo_url,
+            branch=args.branch,
+            workspace=workspace,
+            repo_dir=args.repo_dir,
+        )
 
     pnpm_cmd = resolve_pnpm_cmd()
 

@@ -27,7 +27,8 @@ description: Clone or update https://github.com/vibe-motion/procedural-fish and 
      --output "out/procedural-fish-custom.mov" \
      --props-file "shared/project/render-presets/default.json"
    ```
-3. Return the final absolute video path printed by the script.
+3. To use the bundled source without cloning, copy `projects/org/procedural-fish` into the workspace and pass `--project-path /absolute/path/to/procedural-fish`.
+4. Return the final absolute video path printed by the script.
 
 ## Behavior
 

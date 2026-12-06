@@ -18,7 +18,7 @@ import threading
 from pathlib import Path
 
 DEFAULT_REPO_URL = "https://github.com/vibe-motion/threejs-earth.git"
-DEFAULT_BRANCH = "main"
+DEFAULT_BRANCH = "dist"
 DEFAULT_REPO_DIR = "threejs-earth"
 DEFAULT_OUTPUT = "out/threejs-earth.gif"
 DEFAULT_FPS = 30
@@ -206,6 +206,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--repo-url", default=DEFAULT_REPO_URL, help="Git repository URL")
     parser.add_argument("--branch", default=DEFAULT_BRANCH, help="Git branch to pull")
     parser.add_argument("--repo-dir", default=DEFAULT_REPO_DIR, help="Local directory name for checkout")
+    parser.add_argument("--project-path", default="", help="Existing copied project directory; skip clone/update")
     parser.add_argument("--skip-update", action="store_true", help="Reuse existing repo without fetching")
     parser.add_argument("--output", default=DEFAULT_OUTPUT, help="Output .gif/.mp4 path")
     parser.add_argument(
@@ -245,13 +246,19 @@ def main() -> int:
         require_command("ffmpeg")
 
     workspace = Path(args.workspace).expanduser().resolve()
-    repo_path = ensure_repo(
-        repo_url=args.repo_url,
-        branch=args.branch,
-        workspace=workspace,
-        repo_dir=args.repo_dir,
-        skip_update=args.skip_update,
-    )
+    if args.project_path:
+        repo_path = Path(args.project_path).expanduser().resolve()
+        if not (repo_path / "index.js").is_file():
+            raise RuntimeError(f"--project-path is not a threejs-earth project: {repo_path}")
+        print(f"[Skill] Using local project without update: {repo_path}", flush=True)
+    else:
+        repo_path = ensure_repo(
+            repo_url=args.repo_url,
+            branch=args.branch,
+            workspace=workspace,
+            repo_dir=args.repo_dir,
+            skip_update=args.skip_update,
+        )
 
     script_dir = Path(__file__).resolve().parent
     tool_dir = workspace / ".threejs-earth-renderer"

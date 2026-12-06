@@ -81,11 +81,13 @@ def ensure_repo(
     skip_update: bool,
 ) -> Path:
     if (
-        (workspace / ".git").exists()
-        and (workspace / "package.json").is_file()
+        (workspace / "package.json").is_file()
         and (workspace / "scripts" / "export-video.cjs").is_file()
     ):
         repo_path = workspace
+        if not (workspace / ".git").exists():
+            print(f"[Skill] Using snapshot project without update: {repo_path}", flush=True)
+            return repo_path
         if skip_update:
             print(f"[Skill] Reusing existing repo without update: {repo_path}", flush=True)
             return repo_path

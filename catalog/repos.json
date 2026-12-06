@@ -7,7 +7,9 @@
     "perspective-illusion/SKILL.md uses collection-relative template paths; unavailable vox-explainer motion_check.py was replaced by freeze inspection guidance.",
     "extensions/local/video-production/SKILL.md now routes to the bundled collection instead of machine-specific installation paths.",
     "extensions/local/mobius-promo-taste/SKILL.md no longer contains a local absolute project path or file:/// link.",
-    "sound/SKILL.md is the locally evolved edition layered over the LiuYihey/sound-skill snapshot."
+    "sound/SKILL.md is the locally evolved edition layered over the LiuYihey/sound-skill snapshot.",
+    "threejs-earth-render/scripts/render_threejs_earth.py defaults to the upstream dist branch because that repository has no main branch.",
+    "The Earth and procedural-fish render scripts accept --project-path for a copied local project; Chladni accepts a non-Git snapshot directory as --workspace."
   ],
   "excluded": [
     "dependency directories, virtual environments, Python caches, generated render output, and local secrets",
