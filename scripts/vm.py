@@ -68,7 +68,7 @@ def sha256(path: Path) -> str:
 
 
 def command_find(args: argparse.Namespace) -> int:
-    terms = [term.lower() for term in args.query]
+    terms = [part.lower() for query in args.query for part in query.split() if part.strip()]
     entries = load_skills()["skills"]
     matches = []
     for entry in entries:
@@ -76,9 +76,29 @@ def command_find(args: argparse.Namespace) -> int:
         if all(term in haystack for term in terms):
             matches.append(entry)
     for entry in matches[: args.limit]:
-        print(f"{entry['name']}\n  {entry['entry']}\n  {entry['description'][:360]}")
-    print(f"\n{len(matches)} match(es); showing {min(len(matches), args.limit)}.")
-    return 0 if matches else 1
+        print(f"SKILL {entry['name']}\n  {entry['entry']}\n  {entry['description'][:360]}")
+
+    project_matches = []
+    seen_paths = set()
+    for record in load_repos()["records"]:
+        relative = record["path"]
+        if relative == "." or relative in seen_paths:
+            continue
+        seen_paths.add(relative)
+        project_dir = ROOT / relative
+        searchable = " ".join(str(record.get(key, "")) for key in ("id", "repo", "path", "origin"))
+        for doc_name in ("README.md", "readme.md", "PROMPT.md"):
+            doc = project_dir / doc_name
+            if doc.is_file():
+                searchable += "\n" + doc.read_text(encoding="utf-8", errors="replace")[:30000]
+        if all(term in searchable.lower() for term in terms):
+            project_matches.append(record)
+    for record in project_matches[: args.limit]:
+        print(f"PROJECT {record['id']}\n  {record['path']}\n  source: {record.get('repo') or 'local extension'}")
+
+    total = len(matches) + len(project_matches)
+    print(f"\n{len(matches)} skill(s), {len(project_matches)} project(s); limits {args.limit} each.")
+    return 0 if total else 1
 
 
 def command_info(args: argparse.Namespace) -> int:
