@@ -1,0 +1,409 @@
+{
+  "generatedAt": "2026-12-06T09:39:40.109163+00:00",
+  "organization": "https://github.com/vibe-motion",
+  "organizationRepositoryCount": 19,
+  "organizationRepositoriesCovered": 19,
+  "compatibilityEdits": [
+    "perspective-illusion/SKILL.md uses collection-relative template paths; unavailable vox-explainer motion_check.py was replaced by freeze inspection guidance.",
+    "extensions/local/video-production/SKILL.md now routes to the bundled collection instead of machine-specific installation paths.",
+    "extensions/local/mobius-promo-taste/SKILL.md no longer contains a local absolute project path or file:/// link.",
+    "sound/SKILL.md is the locally evolved edition layered over the LiuYihey/sound-skill snapshot."
+  ],
+  "excluded": [
+    "dependency directories, virtual environments, Python caches, generated render output, and local secrets",
+    "official desktop release binaries, linked from catalog/projects.md",
+    "non-public paid sound material that is unavailable in the organization repositories"
+  ],
+  "records": [
+    {
+      "id": "local-explainer-default",
+      "repo": null,
+      "ref": null,
+      "commit": null,
+      "path": "extensions/local/explainer-default",
+      "origin": "local-extension",
+      "files": 2,
+      "bytes": 23895
+    },
+    {
+      "id": "local-explainer-engaging",
+      "repo": null,
+      "ref": null,
+      "commit": null,
+      "path": "extensions/local/explainer-engaging",
+      "origin": "local-extension",
+      "files": 2,
+      "bytes": 25896
+    },
+    {
+      "id": "local-explainer-high-energy",
+      "repo": null,
+      "ref": null,
+      "commit": null,
+      "path": "extensions/local/explainer-high-energy",
+      "origin": "local-extension",
+      "files": 2,
+      "bytes": 22924
+    },
+    {
+      "id": "local-gsap",
+      "repo": null,
+      "ref": null,
+      "commit": null,
+      "path": "extensions/local/gsap",
+      "origin": "local-agent-extension",
+      "files": 3,
+      "bytes": 23000
+    },
+    {
+      "id": "local-hyperframes",
+      "repo": null,
+      "ref": null,
+      "commit": null,
+      "path": "extensions/local/hyperframes",
+      "origin": "local-agent-extension",
+      "files": 54,
+      "bytes": 343482
+    },
+    {
+      "id": "local-hyperframes-cli",
+      "repo": null,
+      "ref": null,
+      "commit": null,
+      "path": "extensions/local/hyperframes-cli",
+      "origin": "local-agent-extension",
+      "files": 1,
+      "bytes": 8949
+    },
+    {
+      "id": "local-hyperframes-media",
+      "repo": null,
+      "ref": null,
+      "commit": null,
+      "path": "extensions/local/hyperframes-media",
+      "origin": "local-agent-extension",
+      "files": 1,
+      "bytes": 14704
+    },
+    {
+      "id": "local-mobius-promo-taste",
+      "repo": null,
+      "ref": null,
+      "commit": null,
+      "path": "extensions/local/mobius-promo-taste",
+      "origin": "local-extension",
+      "files": 1,
+      "bytes": 7554
+    },
+    {
+      "id": "local-motion-broll",
+      "repo": null,
+      "ref": null,
+      "commit": null,
+      "path": "extensions/local/motion-broll",
+      "origin": "local-extension",
+      "files": 25,
+      "bytes": 213837
+    },
+    {
+      "id": "local-object-separation",
+      "repo": null,
+      "ref": null,
+      "commit": null,
+      "path": "extensions/local/object-separation",
+      "origin": "local-extension",
+      "files": 2,
+      "bytes": 11554
+    },
+    {
+      "id": "local-remotion-best-practices",
+      "repo": null,
+      "ref": null,
+      "commit": null,
+      "path": "extensions/local/remotion-best-practices",
+      "origin": "local-agent-plugin",
+      "files": 40,
+      "bytes": 111430
+    },
+    {
+      "id": "local-sound-effects",
+      "repo": null,
+      "ref": null,
+      "commit": null,
+      "path": "extensions/local/sound-effects",
+      "origin": "local-extension",
+      "files": 117,
+      "bytes": 2514079
+    },
+    {
+      "id": "local-video-production",
+      "repo": null,
+      "ref": null,
+      "commit": null,
+      "path": "extensions/local/video-production",
+      "origin": "local-extension",
+      "files": 2,
+      "bytes": 24699
+    },
+    {
+      "id": "liu-sound",
+      "repo": "LiuYihey/sound-skill",
+      "ref": "main",
+      "commit": "14301fe85f71349b5ec887098504dd25a5a596fc",
+      "path": "sound",
+      "origin": "personal-fork-with-local-skill-override",
+      "localSkillSha256": "6911caf0362e0fa4a222b629ec2595109ff5836b5038bb31e92e0cec90fa1055",
+      "files": 7,
+      "bytes": 855812
+    },
+    {
+      "id": "external-3d-chladni",
+      "repo": "nolangz/3D-Chladni",
+      "ref": "main",
+      "commit": "74d31fa1abfcb6d0725b557a17b21ea6ce7b0790",
+      "path": "projects/renderers/3d-chladni",
+      "origin": "external-renderer",
+      "files": 66,
+      "bytes": 22135825
+    },
+    {
+      "id": "external-ruler-progress",
+      "repo": "sxhzju/ruler-progress-animator",
+      "ref": "skill/ruler-black-theme",
+      "commit": "7052f50bb326d0918cbfe5255d0e52224e38af5c",
+      "path": "projects/renderers/ruler-progress-animator",
+      "origin": "external-renderer",
+      "files": 36,
+      "bytes": 302751
+    },
+    {
+      "id": "external-wechat-2d",
+      "repo": "sxhzju/wechat-2d",
+      "ref": "main",
+      "commit": "45a2f84164fde907e06b2c46c48995161bfbb073",
+      "path": "projects/renderers/wechat-2d",
+      "origin": "external-renderer",
+      "files": 44,
+      "bytes": 402750
+    },
+    {
+      "id": "org-github-profile",
+      "repo": "vibe-motion/.github",
+      "ref": "main",
+      "commit": "fa3e4d33573e15a830fec4fa8e3bd00b15127743",
+      "path": "projects/org/github-profile",
+      "origin": "vibe-motion",
+      "files": 6,
+      "bytes": 633243
+    },
+    {
+      "id": "3d-chladni",
+      "repo": "vibe-motion/3D-Chladni",
+      "ref": "main",
+      "commit": "74d31fa1abfcb6d0725b557a17b21ea6ce7b0790",
+      "path": "projects/renderers/3d-chladni",
+      "origin": "vibe-motion",
+      "files": 66,
+      "bytes": 22135825
+    },
+    {
+      "id": "auto-motion",
+      "repo": "vibe-motion/auto-motion",
+      "ref": "main",
+      "commit": "17ead629d010f7e5495f645d46fafd6876482c32",
+      "path": "projects/org/auto-motion",
+      "origin": "vibe-motion",
+      "files": 239,
+      "bytes": 45997833
+    },
+    {
+      "id": "claude-typer-site",
+      "repo": "vibe-motion/claude-typer",
+      "ref": "clawd-jump",
+      "commit": "bd6f097ac155e30020c60b9f75fd4ff0cb8aae44",
+      "path": "projects/org/claude-typer",
+      "origin": "vibe-motion",
+      "files": 47,
+      "bytes": 378583
+    },
+    {
+      "id": "colorize",
+      "repo": "vibe-motion/colorize",
+      "ref": "main",
+      "commit": "b44ac72dc9fceb8d83ae5f36b87e66167ff032fe",
+      "path": "projects/org/colorize",
+      "origin": "vibe-motion",
+      "files": 11,
+      "bytes": 1261683
+    },
+    {
+      "id": "create-vibe-motion",
+      "repo": "vibe-motion/create-vibe-motion",
+      "ref": "main",
+      "commit": "2657ae9abadb89714bdabf0d3aef210e60ce1223",
+      "path": "projects/org/create-vibe-motion",
+      "origin": "vibe-motion",
+      "files": 42,
+      "bytes": 196124
+    },
+    {
+      "id": "create-vibe-motion-3d",
+      "repo": "vibe-motion/create-vibe-motion-3d",
+      "ref": "main",
+      "commit": "b88aa9999ab37b6202b5d7370a91e85ded0e1919",
+      "path": "projects/org/create-vibe-motion-3d",
+      "origin": "vibe-motion",
+      "files": 28,
+      "bytes": 150829
+    },
+    {
+      "id": "cursorswam",
+      "repo": "vibe-motion/cursorswam",
+      "ref": "main",
+      "commit": "eef4b5e38dcfe30064d5272d8ce5ee738d855f80",
+      "path": "projects/org/cursorswam",
+      "origin": "vibe-motion",
+      "files": 26,
+      "bytes": 21116499
+    },
+    {
+      "id": "fisheye-motion",
+      "repo": "vibe-motion/fisheye-motion",
+      "ref": "main",
+      "commit": "c163ee8c20ffcbba384e792ff0bc26618a392aba",
+      "path": "projects/org/fisheye-motion",
+      "origin": "vibe-motion",
+      "files": 43,
+      "bytes": 2292229
+    },
+    {
+      "id": "hoverslam",
+      "repo": "vibe-motion/hoverslam",
+      "ref": "main",
+      "commit": "fe133fbeaa4846f54584872602d4ba6f90f28e6d",
+      "path": "projects/org/hoverslam",
+      "origin": "vibe-motion",
+      "files": 414,
+      "bytes": 118627300
+    },
+    {
+      "id": "jumping-clawd",
+      "repo": "vibe-motion/jumping-clawd",
+      "ref": "main",
+      "commit": "512825a075370077f3e8157f202a906c1851d6a0",
+      "path": "projects/org/jumping-clawd",
+      "origin": "vibe-motion",
+      "files": 33,
+      "bytes": 378798
+    },
+    {
+      "id": "procedural-fish",
+      "repo": "vibe-motion/procedural-fish",
+      "ref": "main",
+      "commit": "2036ba01df3c3fb4ff5844cbd64c9328dab2b246",
+      "path": "projects/org/procedural-fish",
+      "origin": "vibe-motion",
+      "files": 37,
+      "bytes": 273701
+    },
+    {
+      "id": "code-motion-explainer",
+      "repo": "vibe-motion/remotion-code-motion-explainer",
+      "ref": "main",
+      "commit": "d93c64393ae4c2a5485a3f8ddf4413c1e6fbe994",
+      "path": "projects/org/remotion-code-motion-explainer",
+      "origin": "vibe-motion",
+      "files": 52,
+      "bytes": 9312621
+    },
+    {
+      "id": "code-motion-explainer-semantic",
+      "repo": "vibe-motion/remotion-code-motion-explainer",
+      "ref": "codex/semantic-motion-sound-design",
+      "commit": "eadd1e814b009b8d29ac6912bd1429ca40b89878",
+      "path": "projects/org/remotion-code-motion-explainer-semantic",
+      "origin": "vibe-motion",
+      "files": 54,
+      "bytes": 9332727
+    },
+    {
+      "id": "remotion-starter",
+      "repo": "vibe-motion/remotion-starter",
+      "ref": "main",
+      "commit": "6a521397cb2470466d52a9ba4106e227bfee170e",
+      "path": "projects/org/remotion-starter",
+      "origin": "vibe-motion",
+      "files": 56,
+      "bytes": 2741172
+    },
+    {
+      "id": "skills",
+      "repo": "vibe-motion/skills",
+      "ref": "main",
+      "commit": "f558ec411484b7b20893dff0a1d4408dd386044c",
+      "path": ".",
+      "origin": "vibe-motion",
+      "notes": "The original 17 skills remain at the repository root; generated catalog and integration layers are additive."
+    },
+    {
+      "id": "sound-official",
+      "repo": "vibe-motion/sound",
+      "ref": "main",
+      "commit": "5cedc7e0fd0f2021221198184c778c50d5228fdd",
+      "path": "extensions/official/sound",
+      "origin": "vibe-motion",
+      "files": 7,
+      "bytes": 853288
+    },
+    {
+      "id": "threejs-boids-aquarium",
+      "repo": "vibe-motion/threejs-boids",
+      "ref": "交互鱼缸",
+      "commit": "b184c3762130321c9bd90222fcbd67719fcf4628",
+      "path": "projects/org/threejs-boids-aquarium",
+      "origin": "vibe-motion",
+      "files": 21,
+      "bytes": 5628513
+    },
+    {
+      "id": "threejs-boids-bait-ball",
+      "repo": "vibe-motion/threejs-boids",
+      "ref": "bait-ball",
+      "commit": "3c2667a84bde0d010e1c5504d9e74313faae5140",
+      "path": "projects/org/threejs-boids-bait-ball",
+      "origin": "vibe-motion",
+      "files": 22,
+      "bytes": 36992542
+    },
+    {
+      "id": "threejs-boids-bait-particles",
+      "repo": "vibe-motion/threejs-boids",
+      "ref": "bait-ball-particles",
+      "commit": "ff88b12dc65647c69d789d7e2286bd575ad7ab14",
+      "path": "projects/org/threejs-boids-bait-particles",
+      "origin": "vibe-motion",
+      "files": 26,
+      "bytes": 39754072
+    },
+    {
+      "id": "threejs-earth",
+      "repo": "vibe-motion/threejs-earth",
+      "ref": "dist",
+      "commit": "19fbaf6c0f054db7baed2e86ed33255b38aa4928",
+      "path": "projects/org/threejs-earth",
+      "origin": "vibe-motion",
+      "files": 20,
+      "bytes": 48129896
+    },
+    {
+      "id": "official-website",
+      "repo": "vibe-motion/vibe-motion.github.io",
+      "ref": "main",
+      "commit": "b3da3a5b9a15dfe95153a2b443e3c3972204611e",
+      "path": "projects/org/website",
+      "origin": "vibe-motion",
+      "files": 13,
+      "bytes": 77796
+    }
+  ]
+}

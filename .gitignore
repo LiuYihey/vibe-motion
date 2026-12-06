@@ -1,3 +1,21 @@
 .DS_Store
 .vercel
 .env*.local
+
+# Dependencies and Python caches
+node_modules/
+.pnpm-store/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local secrets; keep documented examples
+.env
+.env.*
+!.env.example
+
+# Generated output from this collection's own commands; nested upstream evidence stays tracked
+/out/
+/renders/
+/frames/

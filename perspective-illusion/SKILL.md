@@ -11,17 +11,20 @@ A level camera on a very long lens (about 2° from 400 m away) flattens a deep s
 
 ## Quick start
 
-```
+Use the `perspective-illusion` directory from this collection as `skill_dir`. For the shared installation it is `~/.agents/skills/vibe-motion/perspective-illusion`; on Windows, use `python` instead of `python3` and equivalent PowerShell path handling.
+
+```bash
 mkdir -p ~/Movies/edits/<date>-<name>/stills && cd $_
 printf '{"type":"module"}' > package.json && npm i three@0.170.0 playwright@1.60.0
-cp -r ~/simcraft/skills/video/perspective-illusion/templates/* .
+cp -r "$skill_dir/templates/"* .
 cp scramble_night.html scene.html                                # or the closest template (see below), then edit
 node render.mjs scene.html x --stills=0.3,1.5,3,6,8.5           # stills of each shot, in stills/
 node render_fast.mjs scene.html preview.mp4 --preview            # whole loop, half size, about 1.5 min
 node render_fast.mjs scene.html final.mp4                        # full quality, about 30 min for 10 s
-python3 ~/simcraft/skills/video/vox-explainer/scripts/motion_check.py final.mp4
-python3 ~/simcraft/skills/video/perspective-illusion/scripts/blink_map.py ffmpeg final.mp4 blink.png
+python3 "$skill_dir/scripts/blink_map.py" ffmpeg final.mp4 blink.png
 ```
+
+Inspect the final video for freezes, blank frames, and unintended blinking. The optional original `vox-explainer/scripts/motion_check.py` is not part of the public source snapshot; use ffmpeg `freezedetect` and representative-frame inspection when it is unavailable.
 
 Fix things on stills and previews. Render full quality only once the preview is approved. Set `$FFMPEG` if ffmpeg isn't on the PATH.
 
@@ -139,7 +142,7 @@ When reviewing stills, look at them like an illustrator: name the three weakest 
 - **`render_fast.mjs`** renders each frame on the GPU as an average of jittered sub-renders: 4 for anti-aliasing, and up to 32 on fast moves for gapless motion blur, sized by how far `window.probe` points move on screen. Use `--preview` for half size at 30 fps. `--from`, `--to` and `--fps` are also available.
 - **`render_smooth.mjs`** gives the same quality for pages without `renderMany`, but averages in ffmpeg, so it is several times slower.
 - **Merge static meshes by material at load** (`BufferGeometryUtils.mergeGeometries`). One scene went from 7,654 draw calls to 530, about 7x faster. Keep anything that moves out of the merge.
-- **Check the final** with `motion_check.py` (nothing freezes) and `blink_map.py`, which counts pixels that flicker in nearly still frames. Compare the count before and after a change. Previews shimmer by design, so judge blinking on the final only.
+- **Check the final** for freezes and use `blink_map.py`, which counts pixels that flicker in nearly still frames. Compare the count before and after a change. Previews shimmer by design, so judge blinking on the final only.
 
 ### The page contract
 

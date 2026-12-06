@@ -2,154 +2,127 @@
   简体中文 | <a href="./README.en.md">English</a>
 </p>
 
-## 安装
+# Vibe Motion Collection
+
+一个供 AI Agent 使用的完整代码动效集合：一个 `vibe-motion` 总入口，加上可独立使用的专项 Skills、完整 Remotion / Three.js 工程、自动视频工作流、音效库与制作质检工具。
+
+本仓库由 [LiuYihey](https://github.com/LiuYihey) 维护，基于 [vibe-motion](https://github.com/vibe-motion) 的公开内容整合，并保留各项目的来源、提交记录与许可证。它不是把所有说明塞进一个上下文，而是让 Agent 先总览任务，再按需读取对应子包。
+
+## 安装到所有 Agent
+
+将仓库放到各 Agent 共用的全局技能目录：
+
+```powershell
+git clone https://github.com/LiuYihey/vibe-motion.git "$HOME\.agents\skills\vibe-motion"
+```
+
+如果目录已经存在：
+
+```powershell
+git -C "$HOME\.agents\skills\vibe-motion" pull --ff-only
+```
+
+Claude Code、Codex、TRAE 等会读取 `~/.agents/skills` 的 Agent 可直接发现 `vibe-motion`。原来的 17 个专项 Skill 仍位于仓库根目录；需要继续以独立名称调用时，可将这些子目录也安装到各自的技能目录。
+
+也可以使用技能安装器选择单独的 Skill：
 
 ```bash
-npx skills add vibe-motion/skills
+npx skills add LiuYihey/vibe-motion
 ```
 
-> 提示：这是一个交互式安装脚本。用空格选择要安装的 skills，建议全部安装；另外别忘了选择对应的智能体（例如 Claude Code），不同智能体的 skill 存放路径不同。
+集合包含大量预览视频、贴图、模型与完整工程，体积明显大于普通 Skill 包。只需要轻量指令时，仍可单独安装根目录中的某个效果 Skill。
 
-## 可用技能
+## 使用方式
 
-### perspective-illusion
-
-制作日式透视错觉风格的循环插画 3D 视频：长焦平面场景通过推拉变焦和环绕运镜展开纵深，适用于街道、路口、车站、商店、房间、公园或屋顶等场景。
-
-<img src="perspective-illusion/assets/demo.gif" alt="perspective-illusion effect" width="540" />
-
-### ruler-progress-render
-
-生成尺子进度动画。触发关键词：尺子进度动画；可配置文字和进度等参数。
-
-<img src="https://img.laosunwendao.com/skill-uploads/916118e2be5c4b33a8c16f35a3b12200.gif" alt="ruler-progress effect" width="540" />
-
-### claude-typer
-
-把提示词文本转换为 Claude Code CLI 风格的打字动画演示。
-
-![claude-typer effect](https://img.laosunwendao.com/skill-uploads/3dbc047456374640bd00a078e22a5008.gif)
-
-### fisheye-motion
-
-制作屏摄风格的鱼眼畸变效果：桶形畸变 + 摩尔纹 + 暗角，可对任意图片做「推镜聚焦 + 黄色标注滑入」的 Remotion 视频。Skill 指引 clone [fisheye-motion](https://github.com/vibe-motion/fisheye-motion) 项目并按需改参数渲染。
-
-<img src="fisheye-motion/assets/fisheye-demo.gif" alt="fisheye focus effect" width="440" />
-
-### procedural-fish-render
-
-生成循环游动的 procedural fish 动画。
-
-![procedural-fish effect](https://img.laosunwendao.com/skill-uploads/96d88ab6cb9a4e1ca76abd73db08d888.gif)
-
-### pixel2motion
-
-将 PNG/JPG/WebP/截图里的 logo 转成平滑、低复杂度、可动效化的 SVG，再生成品牌 logo motion、交互式 HTML 展示、GIF/视频预览和运动 QA 证据。适用于 logo animation、SVG logo reveal、品牌动效交付和像素图到矢量动效的工作流。
-
-<img src="pixel2motion/assets/demo.gif" alt="pixel2motion logo animation effect" width="540" />
-
-### brand-launch-video-star
-
-从公司官网、官方品牌资料或用户上传的产品图出发，制作 15–30 秒、快节奏、强视觉、丝滑的品牌与产品宣传视频。Skill 会先核验 logo、字体、颜色、图片与产品信息，再设计叙事、逐帧时间线和真实产品演示；默认英文、16:9、15 秒，也支持用户自定义时长和画幅。
-
-适合 AI/SaaS 发布片、官网动效视频、消费品牌广告、实体产品宣传、服务与公司理念片。重点不是套模板，而是用真实素材突出产品特性、使用场景、交互过程和结果。
-
-安装后可直接这样使用：
+直接描述任务并指定总入口：
 
 ```text
-使用 $brand-launch-video-star，基于 https://example.com 制作一条 15 秒、
-16:9、全英文的产品发布片。使用官网真实 logo 和素材，展示核心功能，
-整体快节奏、视觉冲击强、转场丝滑。
+使用 $vibe-motion，把这张 PNG Logo 做成可编辑的 SVG 揭示动画，
+交付 HTML、MP4 和关键帧质检图。
 ```
 
-**Burger King — Flame Shift**
+```text
+使用 $vibe-motion，基于 projects/renderers/wechat-2d 制作一段微信聊天动画。
+先把工程复制到当前工作区，再修改消息、尺寸和时长。
+```
 
-<img src="brand-launch-video-star/assets/burger-king-flame-shift.gif" alt="Burger King fast-paced brand launch video" width="300" />
+```text
+使用 $vibe-motion，为这条产品演示完成音效选择、节拍对齐和混音，
+并从最终 MP4 测量响度与 true peak。
+```
 
-**Moonshot AI — Product Hypercut**
+Agent 会读取根目录 [SKILL.md](SKILL.md)，再进入相应专项说明。也可以手动检索：
 
-<img src="brand-launch-video-star/assets/moonshot-product-hypercut.gif" alt="Moonshot AI product launch video" width="360" />
+```bash
+python scripts/vm.py find "logo svg"
+python scripts/vm.py find "srt hyperframes"
+python scripts/vm.py info procedural-fish
+```
 
-### remotion-candlestick
+复制完整工程到可写工作区：
 
-在 Remotion 项目中创建带动画的金融 K 线图（蜡烛图），涵盖 Yahoo Finance 数据获取、Canvas 逐帧绘制、深色交易终端风格、时间线设计，以及 Studio 预览和渲染输出。
+```bash
+python scripts/vm.py copy procedural-fish ./work/procedural-fish
+```
 
-<img src="remotion-candlestick/sp500-kline-demo.gif" alt="S&P 500 candlestick animation" width="440" />
+不要直接在全局共享目录里安装依赖、修改场景或输出成片。复制到项目工作区后再编辑和渲染。
 
-### light-spotlight-render
+## 集合里有什么
 
-生成摆动聚光灯扫过文字的 reveal 动画 HTML，可配置文本、摆幅、灯罩缩放、辉光和背景颜色。
+| 分区 | 内容 |
+| --- | --- |
+| 根目录 17 个 Skill | 克拉尼粒子、上色转场、打字机动画、鱼眼聚焦、聚光灯、透视错觉、Logo 动效、线帘、程序鱼、3D 照片墙、K 线、黑胶、尺子进度、地球航线、微信聊天、迪士尼动画原则、品牌发布片 |
+| `projects/org/` | 组织全部 19 个公开仓库的源码或默认分支快照，包括 auto-motion、两种脚手架、code-motion-explainer、Remotion starter、hoverslam、鱼群变体、浏览器扩展和官网 |
+| `projects/renderers/` | 三个 Skill 直接依赖的外部渲染工程：3D-Chladni、wechat-2d、ruler-progress-animator |
+| `sound/` | 个人 `sound-skill` Fork 与本机演进版使用说明，包含 Freesound 搜索、下载脚本 |
+| `extensions/official/sound/` | Vibe Motion 官方 sound Skill 原始快照 |
+| `extensions/local/` | 视频制作编排、CC0 音效库与混音、Motion B-roll、SAM 2 主体分离、三种产品讲解片、HyperFrames、GSAP、Remotion 最佳实践，以及可选的 Mobius 审美规则 |
+| `catalog/` | 全部 Skill 索引、项目导航、上游仓库与精确 commit 清单 |
 
-<img src="light-spotlight-render/assets/demo.gif" alt="light spotlight effect" width="540" />
+完整目录和启动方式见 [项目目录](catalog/projects.md)；机器可读清单见 [repos.json](catalog/repos.json) 与 [skills.json](catalog/skills.json)。`repos.json` 同时记录本地兼容修改、重复来源和未纳入 Git 的内容。
 
-### printed-curtain-render
+## 典型任务入口
 
-把 PNG、JPEG 或 WebP 图片和可选文字织进可交互的 p5.js 线帘模拟。图案烘焙在布料材质坐标中，会随独立丝线拉伸、折叠和散开；输出为可离线运行的 HTML 目录，并带实时物理参数面板。
+| 想做什么 | 优先读取 |
+| --- | --- |
+| 产品宣传片、App 功能演示、社交视频 | `extensions/local/video-production/SKILL.md` |
+| 官网或品牌素材驱动的发布片 | `brand-launch-video-star/SKILL.md` |
+| 脚本、SRT、技术原理或 UI 流程的可编辑代码动画 | `projects/org/remotion-code-motion-explainer/SKILL.md` |
+| 已有 SRT，希望自动拆镜头并连续生成 | `projects/org/auto-motion/PROMPT.md` |
+| HTML / HyperFrames 视频、字幕、旁白、转场 | `extensions/local/hyperframes/SKILL.md` |
+| Logo 矢量化与动效 | `pixel2motion/SKILL.md` |
+| 动画僵硬、不自然、缺少节奏感 | `disney-animation-rule-skill/SKILL.md` |
+| 真人口播配动态图形 B-roll | `extensions/local/motion-broll/SKILL.md` |
+| 音效搜索、混音、响度验证 | `sound/SKILL.md` 与 `extensions/local/sound-effects/SKILL.md` |
+| 三维粒子、地球、鱼群、软体物理 | `3d-chladni-render/`、`threejs-earth-render/`、`projects/org/threejs-boids-aquarium/`、`projects/org/hoverslam/` |
 
-<img src="printed-curtain-render/assets/maoxuezhang-printed-curtain.gif" alt="printed curtain simulation with 猫学长 artwork" width="300" />
+## 完整快照与更新
 
-<sub>线帘引擎改编自 Jason Labbe 的 Dynamic ropes 2，按 CC BY-SA 4.0 许可。</sub>
+本仓库采用**源码快照**而非 Git Submodule。克隆主仓库即可获得全部已收录文件，不需要先初始化子模块。以下内容不进入 Git：
 
-### remotion-3d-ticker
+- `node_modules`、Python 虚拟环境、浏览器和模型缓存；
+- 渲染帧、临时视频、测试输出；
+- `.env`、密钥与本机凭据；
+- 下载后生成的依赖或构建垃圾。
 
-生成基于 Remotion 的无限循环 3D 照片滚动墙/瀑布流动画。可自由配置图片列、滚动方向与速度。
+上游 Release 中的桌面安装包、屏保和付费音效不重复提交。[项目目录](catalog/projects.md) 提供官方下载位置与未公开内容的明确说明。
 
-<img src="remotion-3d-ticker/assets/VerticalTicker.gif" alt="3d ticker effect" width="540" />
+更新上游快照后，应同步修改 `catalog/repos.json` 中的分支和 commit，并运行：
 
-### remotion-vinyl-player
+```bash
+python scripts/vm.py catalog
+```
 
-生成优雅逼真的黑胶唱片机/音乐播放器动画。支持自定义专辑封面、歌曲信息，并包含唱片无限旋转与文字无缝循环滚动（跑马灯）的视觉效果。
+该命令只重新扫描 `SKILL.md`，不会联网或替换源码。
 
-<img src="remotion-vinyl-player/assets/VinylPlayer.gif" alt="vinyl player effect" width="540" />
+## 许可证与署名
 
-### threejs-earth-render
+这是一个多来源集合，**不存在覆盖所有子项目的单一许可证**。每个目录继续适用其原有 LICENSE、README、第三方声明和素材条款：
 
-克隆或更新 `vibe-motion/threejs-earth`，并使用 Puppeteer 渲染 Three.js 3D 地球航线飞行动画。适用于地球飞线、城市航线转场和 16:9 地球动效 GIF/MP4 导出。
+- 代码、模板和脚本按各自项目的许可证使用；
+- 演示图片、音乐、字体、角色、模型与商标可能有单独限制；
+- CC BY、CC BY-SA、CC BY-NC 等要求必须按原条目保留署名、相同方式共享或非商业限制；
+- `extensions/local/` 是本机相关工作流的整合，不应标称为 Vibe Motion 官方内容；
+- `extensions/local/mobius-promo-taste/` 是可选的产品专用偏好，与通用任务无关时无需读取。
 
-<img src="threejs-earth-render/assets/earth.gif" alt="threejs earth route animation" width="448" />
-
-### 3d-chladni-render
-
-克隆或更新 `nolangz/3D-Chladni`，并通过项目自带的确定性导出器生成 3D 克拉尼粒子 MP4 或透明 ProRes MOV。支持动态声沙、模态声沙、宇宙网、动态宇宙网，以及音频驱动、粒子密度、灯光、旋转和可复现种子。
-
-<img src="3d-chladni-render/assets/3d-chladni-cosmic.gif" alt="3D Chladni cosmic particle motion" width="304" />
-
-<sub>预览素材：3D Chladni media by Lykno，采用 CC BY-NC 4.0 许可。</sub>
-
-### wechat-2d-render
-
-克隆或更新 `sxhzju/wechat-2d`，并渲染默认微信聊天 2D 动效视频。适用于微信聊天动画、视频消息气泡动效和透明背景 Remotion 导出。
-
-<img src="wechat-2d-render/assets/wechat-2d-demo.gif" alt="wechat 2d chat motion effect" width="390" />
-
-### disney-animation-rule-skill
-
-将迪士尼动画12原则应用于程序化动画的设计与工程实践。适用于创建、改进、审查或调试代码驱动的动画（Web、SVG、Canvas、React、Remotion、游戏、UI、角色、摄像机、3D 场景等），尤其当动画感觉僵硬、轻飘、机械、不清晰或物理正确但视觉表现力不足时。
-
-### colorize
-
-黑白 → 彩色的上色转场：单彩渐变 + 动感模糊 + 丁达尔旋焦。画面先是黑白并带旋转模糊，彩色从左向右扫入，旋焦从中心向外回正，最后留下柔和光晕。支持图片、视频、iPhone 实况照片（HEIC/JPG + MOV）和安卓动态照片，多个素材可拼成一条短片。独立仓库：[vibe-motion/colorize](https://github.com/vibe-motion/colorize)。
-
-<img src="colorize/assets/demo.gif" alt="colorize black-and-white to color reveal" width="440" />
-
-## 提交贡献
-
-提交 PR 前，请先压缩所有 GIF。每个 GIF 必须小于 1 MB（1,000,000 字节），建议控制在 250 KB（250,000 字节）以内。可以通过降低预览分辨率、帧率和色板大小来压缩；提交前请确认完整时长、循环以及关键文字和主体仍可辨识。
-
-## 杂项
-
-### 鱼群模拟
-
-基于 Three.js 的 boids 鱼群模拟项目。这个不是 skill，只作为独立项目展示。
-
-项目地址：[vibe-motion/threejs-boids](https://github.com/vibe-motion/threejs-boids)
-
-<img src="https://raw.githubusercontent.com/vibe-motion/threejs-boids/%E4%BA%A4%E4%BA%92%E9%B1%BC%E7%BC%B8/demo.gif" alt="threejs boids fish school simulation" width="540" />
-
-## 交流
-
-到 https://github.com/vibe-motion 主页加联系方式
-
-## Star History
-
-[![Star History Chart](https://star-history.dera.page/svg?repos=vibe-motion/skills&type=Date)](https://star-history.dera.page/#vibe-motion/skills&Date)
+公开上游项目的原始地址均可在 [repos.json](catalog/repos.json) 中追溯。若某个项目缺少许可证，不代表可以任意再分发或用于商业用途。
